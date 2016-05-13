@@ -22,8 +22,8 @@ TIP: 広告の表示には別途、AMoAd SDKが必要です。
 [options="header"]
 |===
 |サービス |種類 |サイズ
-|link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/UnityPlugin/Display.asciidoc[バナー広告] |画像、HTML |320×50、320×100、300×250、728×90
-|link:https://github.com/amoad/amoad-android-sdk/wiki/Interstitial[インタースティシャル（全画面）広告] |画像 |300x250
+|バナー広告 |画像、HTML |320×50、320×100、300×250、728×90
+|インタースティシャル（全画面）広告 |画像 |300x250
 |ネイティブ広告 |未対応 |未対応
 |===
 
