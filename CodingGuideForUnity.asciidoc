@@ -129,8 +129,8 @@ TIP: リンクボタン、閉じるボタンが押された時は自動的に閉
 == サンプルアプリケーションの使用方法
 === AMoAdUnityPluginInterstitialSample
 
-link:../../Samples/UnityPlugin/AMoAdUnityPluginInterstitialSample[サンプルコード]
-
+link:https://github.com/yunkwanho/amoad-android-sdk/tree/master/Samples/AndroidStudio/DisplayInterstitial/AMoAdInterstitialSample[サンプルコード(Android Studio版)]
+link:https://github.com/yunkwanho/amoad-android-sdk/tree/master/Samples/Eclipse/DisplayInterstitial/AMoAdInterstitialSample[サンプルコード(Eclipse版)]
 .AMoAdUnityPluginInterstitialSample.cs
 [source,csharp]
 ----
