@@ -62,10 +62,26 @@ AMoAdCocos2dxModule::setInterstitialDisplayClickable(SID, clickable);
 AMoAdCocos2dxModule::setInterstitialDialogShown(SID, shown);
 ----
 
-.インタースティシャル（全画面）広告を表示する
+.リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue
 [source,cpp]
 ----
-AMoAdCocos2dxModule::showInterstitialAd(SID);
+AMoAdCocos2dxModule::setInterstitialAutoReload(SID, false);
+----
+
+.広告をロードする。
+[source,cpp]
+----
+AMoAdCocos2dxModule::loadInterstitialAd(SID);
+----
+
+.ボタン押下時など広告の表示を開始したいタイミングで、ShowInterstitialAd()メソッドを呼び出します。
+[source,cpp]
+----
+//広告がロードされているかどうかをチェックする
+if (AMoAdCocos2dxModule::isLoadedInterstitialAd(SID)) {
+  //広告表示
+  AMoAdCocos2dxModule::showInterstitialAd(SID);
+}
 ----
 
 === パラメタの説明
