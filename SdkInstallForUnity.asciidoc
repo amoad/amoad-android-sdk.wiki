@@ -101,5 +101,5 @@ AMoAd SDK for Androidの導入手順は以下のとおりです。
 
 
 TIP: AMoAd SDK for Androidの導入について詳しくは、
-link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[インストールガイド]を
+導入ガイドを(link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio[Android Studio版] / link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse[Eclipse版])を
 ご参照ください。
