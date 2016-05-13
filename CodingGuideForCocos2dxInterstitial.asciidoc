@@ -35,7 +35,7 @@ TIP: パネル以外の画像を標準画像から変える場合は、担当営
 [source,cpp]
 ----
 static const char* SID = "管理画面から発行されるsidを設定してください";
-...
+
 bool HelloWorld::init()
 {
   AMoAdCocos2dxModule::registerInterstitialAd(SID);
@@ -47,7 +47,7 @@ bool HelloWorld::init()
   AMoAdCocos2dxModule::loadInterstitialAd (sid);
 }
 
-void HelloWorld::buttonClicked()
+void HelloWorld::clicked()
 {
   //広告がロードされているかどうかを確認する
   if(AMoAdCocos2dxModule::isLoadedInterstitialAd(SID)) {
