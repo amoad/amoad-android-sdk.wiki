@@ -109,6 +109,32 @@ sidを指定してパネル画像を設定します。
 |clickable |boolean 2+|確認ダイアログを表示するかどうか(default:true)
 |===
 
+==== AMoAdUnityPlugin.SetInterstitialAutoReload()
+自動リロードフラグを設定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|autoReload |boolean 2+|自動リロードをするかどうか(default:true)
+|===
+
+==== AMoAdUnityPlugin.LoadInterstitialAd()
+広告をロードする。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|===
+
+==== AMoAdUnityPlugin.IsLoadedInterstitialAd()
+広告がロードされているかどうかを判定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|戻り値 |bool 2+|広告がロードされているかどうか
+|===
+
 ==== AMoAdUnityPlugin.ShowInterstitialAd()
 sidを指定して広告の表示を行います。
 [options="header"]
