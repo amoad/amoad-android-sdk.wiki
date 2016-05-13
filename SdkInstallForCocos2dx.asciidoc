@@ -47,10 +47,12 @@ TIP: /Cocos2dxModule/AMoAdCocos2dxModule.zip
 [horizontal]
 AMoAdCocos2dxModule.h::
 モジュールのメインヘッダ
+AMoAdCocos2dxModule.mm::
+iOS版モジュールブリッジの実装
 AMoAdCocos2dxModule.cpp::
-C++モジュールブリッジの実装
+Android版モジュールブリッジの実装
 com/amoad/cocos2dx/AMoAdCocos2dxModule.java::
-Androidモジュールブリッジの実装
+Android版モジュールブリッジの実装
 
 上記のファイルが揃っていれば、モジュールの適用は完了です。
 
