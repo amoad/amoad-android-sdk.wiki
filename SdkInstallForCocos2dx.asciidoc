@@ -23,7 +23,7 @@ TIP: 広告の表示には別途、AMoAd SDKが必要です。
 |===
 |サービス |種類 |サイズ
 |link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Cocos2dxModule/Display.asciidoc[バナー広告] |画像、HTML |320×50、320×100、300×250、728×90
-|link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Cocos2dxModule/Interstitial.asciidoc[インタースティシャル（全画面）広告] |画像 |300x250
+|link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dx[インタースティシャル（全画面）広告] |画像 |300x250
 |ネイティブ広告 |未対応 |未対応
 |===
 
