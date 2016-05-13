@@ -35,52 +35,25 @@ TIP: パネル以外の画像を標準画像から変える場合は、担当営
 [source,cpp]
 ----
 static const char* SID = "管理画面から発行されるsidを設定してください";
-----
+...
+bool HelloWorld::init()
+{
+  AMoAdCocos2dxModule::registerInterstitialAd(SID);
+  //AMoAdCocos2dxModule::setInterstitialPortraitPanel (sid, "縦画面のパネルに使用する画像ファイル名");
+  //AMoAdCocos2dxModule::setInterstitialLandscapePanel (sid, "横画面のパネルに使用する画像ファイル名");
+  //AMoAdCocos2dxModule::setInterstitialDisplayClickable (sid, clickable);
+  //AMoAdCocos2dxModule::setInterstitialDialogShown (sid, shown);
+  //AMoAdCocos2dxModule::setInterstitialAutoReload(AD_SID, false);
+  AMoAdCocos2dxModule::loadInterstitialAd (sid);
+}
 
-.インタースティシャル（全画面）広告を登録する
-[source,cpp]
-----
-AMoAdCocos2dxModule::registerInterstitialAd(SID);
-----
-
-.横・縦画面のパネル画像をファイル名で指定する
-[source,cpp]
-----
-AMoAdCocos2dxModule::setInterstitialPortraitPanel(SID, "縦画面のパネルに使用する画像ファイル名");
-AMoAdCocos2dxModule::setInterstitialLandscapePanel(SID, "横画面のパネルに使用する画像ファイル名");
-----
-
-.広告面をクリックできるかどうかを設定する
-[source,cpp]
-----
-AMoAdCocos2dxModule::setInterstitialDisplayClickable(SID, clickable);
-----
-
-.確認ダイアログを表示するかどうかを設定する
-[source,cpp]
-----
-AMoAdCocos2dxModule::setInterstitialDialogShown(SID, shown);
-----
-
-.リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue
-[source,cpp]
-----
-AMoAdCocos2dxModule::setInterstitialAutoReload(SID, false);
-----
-
-.広告をロードする。
-[source,cpp]
-----
-AMoAdCocos2dxModule::loadInterstitialAd(SID);
-----
-
-.ボタン押下時など広告の表示を開始したいタイミングで、ShowInterstitialAd()メソッドを呼び出します。
-[source,cpp]
-----
-//広告がロードされているかどうかをチェックする
-if (AMoAdCocos2dxModule::isLoadedInterstitialAd(SID)) {
-  //広告表示
-  AMoAdCocos2dxModule::showInterstitialAd(SID);
+void HelloWorld::buttonClicked()
+{
+  //広告がロードされているかどうかを確認する
+  if(AMoAdCocos2dxModule::isLoadedInterstitialAd(SID)) {
+    //広告表示
+    AMoAdCocos2dxModule::showInterstitialAd(SID);
+  }
 }
 ----
 
