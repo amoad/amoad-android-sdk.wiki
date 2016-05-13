@@ -3,18 +3,6 @@
 :toc-title: 目次
 :toclevels: 4
 
-= インタースティシャル（全画面）広告ガイド AMoAd Unity Plugin {version} Guide
-
-NOTE: インタースティシャル広告の概要については、link:../Interstitial/Guide.asciidoc[こちら]をご参照ください。
-
-NOTE: SDKのインストールについてはこちら（link:../Install/Install.asciidoc[iOS版]/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
-
-NOTE: Unityプラグインのインストールについてはlink:Guide.asciidoc[こちら]をご参照ください。
-
-NOTE: ダウンロードはこちら（link:https://github.com/amoad/amoad-ios-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-ios-sdk/releases#[最新版]）からお願いします。
-
-NOTE: サンプルコードが/Samples/UnityPlugin/にありますので、管理画面から取得したsidを入力して動かしてください。
-
 toc::[]
 
 :numbered:
@@ -125,37 +113,3 @@ sidを指定して広告を閉じます。
 |===
 
 TIP: リンクボタン、閉じるボタンが押された時は自動的に閉じるので、このメソッドを呼び出す必要はありません。
-
-== サンプルアプリケーションの使用方法
-=== AMoAdUnityPluginInterstitialSample
-
-link:https://github.com/yunkwanho/amoad-android-sdk/tree/master/Samples/AndroidStudio/DisplayInterstitial/AMoAdInterstitialSample[サンプルコード(Android Studio版)]
-
-link:https://github.com/yunkwanho/amoad-android-sdk/tree/master/Samples/Eclipse/DisplayInterstitial/AMoAdInterstitialSample[サンプルコード(Eclipse版)]
-
-.AMoAdUnityPluginInterstitialSample.cs
-[source,csharp]
-----
-public class AMoAdUnityPluginInterstitialSample : MonoBehaviour {
-
-  private static string SID = "管理画面から発行されるsidを設定してください";
-  private static string PORTRAIT_IMAGE_NAME = "パネルに使用する画像ファイル名";
-  private static string LANDSCAPE_IMAGE_NAME = "パネルに使用する画像ファイル名";
-
-  void Awake () {
-    //広告準備
-    AMoAdUnityPlugin.RegisterInterstitialAd (sid:SID);
-    AMoAdUnityPlugin.SetInterstitialPortraitPanel (sid:SID, imageName:PORTRAIT_IMAGE_NAME);
-    AMoAdUnityPlugin.SetInterstitialLandscapePanel (sid:SID, imageName:LANDSCAPE_IMAGE_NAME);
-    //AMoAdUnityPlugin.SetInterstitialDisplayClickable (sid:SID, clickable:false);
-    //AMoAdUnityPlugin.SetInterstitialDialogShown (sid:SID, shown:false);
-
-    //広告表示
-    AMoAdUnityPlugin.ShowInterstitialAd (SID);
-  }
-}
-----
-
-. AMoAdUnityPluginInterstitialSample.csのSIDに管理画面から発行されるsidを入力してください
-. パネル画像を変えたいときはSetInterstitialPortraitPanel()または、SetInterstitialLandscapePanel()メソッドのimageNameを変更してください
-. link:Guide.asciidoc[導入ガイド]の手順に従いプラグイン、SDKの導入、ビルドを行ってください
