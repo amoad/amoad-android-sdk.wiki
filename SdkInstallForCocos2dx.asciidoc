@@ -59,4 +59,4 @@ Android版モジュールブリッジの実装
 == ビルド、環境設定
 AMoAd SDK を導入して、通常の手順にてCocos2d-xプロジェクトのビルドを行ってください。
 
-NOTE: SDKの導入については、link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[こちら]をご参照ください。
+NOTE: SDKの導入については、こちら(link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio[Android Studio版]/link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio[Eclipse版])をご参照ください。
