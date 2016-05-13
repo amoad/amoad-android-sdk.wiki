@@ -73,10 +73,8 @@ image:images/U4_1_1_5.png[
 [horizontal]
 AMoAdUnityPlugin.cs::
 プラグインのメインクラス
-iOS/AMoAdUnityPlugin.mm::
-iOS版プラグインブリッジの実装
 Android/AMoAdUnityPlugin.jar::
-Android版プラグインブリッジの実装
+Androidのプラグインブリッジの実装
 
 上記のファイルが揃っていれば、プラグインの適用は完了です。
 
