@@ -25,6 +25,9 @@ dependencies {
 }
 ----
 
+[TIP]
+link:https://developers.google.com/android/guides/setup[Setting Up Google Play Services]
+
 
 == AMoAd SDKの追加
 Project Navigatorを開き、Modulesフォルダ以下のファイルをすべてコピーする +
