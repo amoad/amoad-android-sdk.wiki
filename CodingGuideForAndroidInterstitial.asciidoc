@@ -20,15 +20,16 @@ toc::[]
 	com.amoad.InterstitialAd.setPortraitPanel(SID, R.drawable.amoad_panel);
 	com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
 
-. 広告面をクリックできるかどうかを設定する:default = true
+. 広告面をクリックできるかどうかを設定する(default:true)
 
 	com.amoad.InterstitialAd.setDisplayClickable(SID, clickable);
 
-. 確認ダイアログを表示するかどうかを設定する:default = true
+. 確認ダイアログを表示するかどうかを設定する(default:true)
 
 	com.amoad.InterstitialAd.setDialogShown(SID, shown);
 
-. リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります):default = true
+. リロードを手動にしたい場合はautoReloadにfalseを設定する(default:true) +
+※autoReloadをfalseに設定した場合は、毎回load関数を呼ぶ必要があります
 
 	com.amoad.InterstitialAd.setAutoReload(SID, autoReload);
 
