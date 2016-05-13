@@ -50,9 +50,16 @@ public class AMoAdUnityPluginInterstitialSample : MonoBehaviour {
     AMoAdUnityPlugin.SetInterstitialLandscapePanel (sid:SID, imageName:LANDSCAPE_IMAGE_NAME);
     //AMoAdUnityPlugin.SetInterstitialDisplayClickable (sid:SID, clickable:false);
     //AMoAdUnityPlugin.SetInterstitialDialogShown (sid:SID, shown:false);
+    //AMoAdUnityPlugin.SetInterstitialAutoReload (sid:SID, autoReload:false);
+    AMoAdUnityPlugin.LoadInterstitialAd (sid:SID);
+  }
 
-    //広告表示
-    AMoAdUnityPlugin.ShowInterstitialAd (SID);
+  void OnButtonClicked() {
+    //広告読み込み完了をチェックする
+    if (AMoAdUnityPlugin.IsLoadedInterstitialAd (SID)) {
+      //広告表示
+      AMoAdUnityPlugin.ShowInterstitialAd (SID);
+    }
   }
 }
 ----
