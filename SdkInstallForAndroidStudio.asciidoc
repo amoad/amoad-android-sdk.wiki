@@ -1,7 +1,4 @@
 :Version: 4.5.0
-:toc: macro
-:toc-title: 目次
-:toclevels: 4
 
 = AMoAd SDK {version} Setup Guide for Android - Android Studio 版
 
