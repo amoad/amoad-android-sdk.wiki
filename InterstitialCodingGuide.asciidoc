@@ -5,15 +5,6 @@
 
 = インタースティシャル（全画面）広告ガイド AMoAd SDK {version} Guide for Android
 
-NOTE: インタースティシャル広告の概要については、link:Overview-Interstitial.asciidoc[こちら]をご参照ください。
-
-NOTE: SDKのインストールについてはlink:Setup.asciidoc[こちら]をご参照ください。
-
-NOTE: モジュールのダウンロードはこちら（link:https://github.com/amoad/amoad-android-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-android-sdk/releases#[最新版]）からお願いします。
-
-NOTE: サンプルコードが/Samples/Eclipse/AMoAdInterstitialSample/と + 
-/Samples/AndroidStudio/AMoAdInterstitialSample/にありますので、管理画面から取得したsidを入力して動かしてください。
-
 toc::[]
 
 :numbered:
