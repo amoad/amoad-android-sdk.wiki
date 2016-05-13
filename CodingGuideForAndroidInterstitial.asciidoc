@@ -34,19 +34,11 @@ toc::[]
 
 . 広告をロードする。 +
 
-	com.amoad.InterstitialAd.load(activity, SID, new com.amoad.AdLoadListener() {
-		@Override
-		public void onLoaded(com.amoad.AdResult result, com.amoad.AMoAdError error) {
-	    }
-	});
+	com.amoad.InterstitialAd.load(activity, SID, ...);
 
 . ボタン押下時など広告の表示を開始したいタイミングで、以下のメソッドを呼び出します。 +
 
-	com.amoad.InterstitialAd.show(SID, new com.amoad.InterstitialAd.OnCloseListener() {
-		@Override
-		public void onClose(com.amoad.InterstitialAd.Result result) {
-	    }
-	});
+	com.amoad.InterstitialAd.show(SID, ...);
 
 . 画面回転対応のためActivityのonConfigurationChanged()をオーバーライドする。 +
 
@@ -74,81 +66,86 @@ link:https://github.com/amoad/amoad-android-sdk/wiki/Interstitial[こちら]を�
 [source,java]
 ----
 public class MainActivity extends Activity {
-	private static final String SID = "管理画面から発行されるsidを設定してください";
+  private static final String SID = "管理画面から発行されるsidを設定してください";
 
-	@Override
-	protected void onCreate(Bundle savedInstanceState) {
-		super.onCreate(savedInstanceState);
-		setContentView(R.layout.activity_main);
+  @Override
+  protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.activity_main);
 
-		// sidを登録する
-		com.amoad.InterstitialAd.register(SID);
-		// 閉じるボタン画像（40dpx40dp）
-		com.amoad.InterstitialAd.setCloseButton(SID, R.drawable.amoad_close_btn, R.drawable.amoad_close_btn_h);
-		// リンクボタン画像（280dpx50dp）
-		com.amoad.InterstitialAd.setLinkButton(SID, R.drawable.amoad_link_btn, R.drawable.amoad_link_btn_h);
-		// 縦画面のパネル画像（310dpx380dp）
-		com.amoad.InterstitialAd.setPortraitPanel(SID, R.drawable.amoad_panel);
-		// 横画面のパネル画像（380dpx310dp）
-		com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
+    // sidを登録する
+    com.amoad.InterstitialAd.register(SID);
+    // 閉じるボタン画像（40dpx40dp）
+    com.amoad.InterstitialAd.setCloseButton(SID, R.drawable.amoad_close_btn, R.drawable.amoad_close_btn_h);
+    // リンクボタン画像（280dpx50dp）
+    com.amoad.InterstitialAd.setLinkButton(SID, R.drawable.amoad_link_btn, R.drawable.amoad_link_btn_h);
+    // 縦画面のパネル画像（310dpx380dp）
+    com.amoad.InterstitialAd.setPortraitPanel(SID, R.drawable.amoad_panel);
+    // 横画面のパネル画像（380dpx310dp）
+    com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
 
-		// 広告面をクリックできるかどうかを設定する：デフォルトはtrue
-		//com.amoad.InterstitialAd.setDisplayClickable(SID, false);
-		// 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue
-		//com.amoad.InterstitialAd.setDialogShown(SID, false);
-		// リロードを手動にしたい場合はautoReloadにfalseを設定する
-		//com.amoad.InterstitialAd.setAutoReload(SID, false);
+    // 広告面をクリックできるかどうかを設定する：デフォルトはtrue
+    //com.amoad.InterstitialAd.setDisplayClickable(SID, false);
+    // 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue
+    //com.amoad.InterstitialAd.setDialogShown(SID, false);
+    // リロードを手動にしたい場合はautoReloadにfalseを設定する
+    //com.amoad.InterstitialAd.setAutoReload(SID, false);
 
-		// 広告をロードする
-		com.amoad.InterstitialAd.load(this, SID, new com.amoad.AdLoadListener() {
-			@Override
-			public void onLoaded(com.amoad.AdResult result, com.amoad.AMoAdError error) {
-			}
-		});
+    // 広告をロードする
+    com.amoad.InterstitialAd.load(this, SID, new com.amoad.AdLoadListener() {
+      @Override
+      public void onLoaded(com.amoad.AdResult result, com.amoad.AMoAdError error) {
+      }
+    });
 
-		findViewById(R.id.show).setOnClickListener(new View.OnClickListener() {
-			@Override
-			public void onClick(View v) {
-				if(com.amoad.InterstitialAd.isLoaded(SID)) {
-					// インタースティシャル広告を表示する
-					com.amoad.InterstitialAd.show(SID, new com.amoad.InterstitialAd.OnCloseListener() {
-						@Override
-						public void onClose(com.amoad.InterstitialAd.Result result) {
-							switch (result) {
-							case Click:
-								// リンクボタンがクリックされたので閉じました
-								break;
-							case Close:
-								// 閉じるボタンがクリックされたので閉じました
-								break;
-							case CloseFromApp:
-								// 広告のクローズ
-								break;
-							case Duplicated:
-								// 既に開かれているので開きませんでした
-								break;
-							case Failure:
-								// 広告の取得に失敗しました
-								break;
-							}
-						}
-					});
-				}
-			}
-		});
-	}
+    findViewById(R.id.show).setOnClickListener(new View.OnClickListener() {
+      @Override
+      public void onClick(View v) {
+        showIfLoaded();
+      }
+    });
+  }
 
-	@Override
-	public void onConfigurationChanged(Configuration newConfig) {
-		super.onConfigurationChanged(newConfig);
-		com.amoad.InterstitialAd.onConfigurationChanged(newConfig);
-	}
+  void showIfLoaded() {
+    // インタースティシャル広告がロードされていることを確認する
+    if(com.amoad.InterstitialAd.isLoaded(SID)) {
+      // インタースティシャル広告を表示する
+      com.amoad.InterstitialAd.show(SID, new com.amoad.InterstitialAd.OnCloseListener() {
+        @Override
+        public void onClose(com.amoad.InterstitialAd.Result result) {
+          switch (result) {
+          case Click:
+            // リンクボタンがクリックされたので閉じました
+            break;
+          case Close:
+            // 閉じるボタンがクリックされたので閉じました
+            break;
+          case CloseFromApp:
+            // 広告のクローズ
+            break;
+          case Duplicated:
+            // 既に開かれているので開きませんでした
+            break;
+          case Failure:
+            // 広告の取得に失敗しました
+            break;
+          }
+        }
+      });
+    }
+  }
 
-	@Override
-	protected void onDestroy() {
-		super.onDestroy();
-		com.amoad.InterstitialAd.close(SID);
-	}
+  @Override
+  public void onConfigurationChanged(Configuration newConfig) {
+    super.onConfigurationChanged(newConfig);
+    com.amoad.InterstitialAd.onConfigurationChanged(newConfig);
+  }
+
+  @Override
+  protected void onDestroy() {
+    super.onDestroy();
+    com.amoad.InterstitialAd.close(SID);
+  }
 }
 ----
 
