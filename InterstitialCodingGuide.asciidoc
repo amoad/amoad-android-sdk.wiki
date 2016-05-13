@@ -69,7 +69,7 @@ toc::[]
 
 TIP: パネル以外の画像も設定できます。以下を参照してください。
 画像のサイズについては、
-link:https://github.com/amoad/amoad-ios-sdk/blob/61f6e08a5a27a3390e53c8254aa60edae20f3103/Documents/Interstitial/Guide.asciidoc[こちら]をご参照ください。
+link:https://github.com/amoad/amoad-android-sdk/wiki/Interstitial[こちら]をご参照ください。
 
 === 実装例
 
