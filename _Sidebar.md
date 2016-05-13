@@ -6,8 +6,8 @@
  - [導入ガイド(Eclipse)](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse)
  - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/InterstitialCodingGuide)
 - Unity
- - [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/UnityPlugin/Guide.asciidoc)
- - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/UnityPlugin/Interstitial.asciidoc)
+ - [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity)
+ - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnity)
 - Cocos2d-x
- - [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Cocos2dxModule/Guide.asciidoc)
- - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Cocos2dxModule/Interstitial.asciidoc)
+ - [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx)
+ - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dx)
