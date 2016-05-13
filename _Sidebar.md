@@ -4,7 +4,7 @@
 - Android
  - [導入ガイド(Android Studio)](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio)
  - [導入ガイド(Eclipse)](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse)
- - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForInterstitial)
+ - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForAndroidInterstitial)
 - Unity
  - [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity)
  - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnityInterstitial)
