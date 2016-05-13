@@ -21,6 +21,10 @@ toc::[]
 `AMoAdUnityPlugin.SetInterstitialDisplayClickable (sid, clickable);`
 . 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue +
 `AMoAdUnityPlugin.SetInterstitialDialogShown (sid, shown);`
+. リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue +
+`AMoAdUnityPlugin.SetInterstitialAutoReload (sid, false);`
+. 広告をロードする。 +
+`AMoAdUnityPlugin.LoadInterstitialAd (sid);`
 . ボタン押下時など広告の表示を開始したいタイミングで、ShowInterstitialAd()メソッドを呼び出します。 +
 `AMoAdUnityPlugin.ShowInterstitialAd (sid);`
 
