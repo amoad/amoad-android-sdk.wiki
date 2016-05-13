@@ -1,7 +1,6 @@
 :Version: 1.2.0
-:toc: macro
-:toc-title: 目次
-:toclevels: 4
+
+= インタースティシャル（全画面）広告ガイド AMoAd Unity Plugin {version} Guide
 
 toc::[]
 
