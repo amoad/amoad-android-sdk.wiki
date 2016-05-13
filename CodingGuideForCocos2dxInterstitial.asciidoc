@@ -1,4 +1,4 @@
-:Version: 1.2.0
+:Version: 1.3.0
 :toc: macro
 :toc-title: 目次
 :toclevels: 4
@@ -23,6 +23,10 @@ toc::[]
 `AMoAdCocos2dxModule::setInterstitialDisplayClickable (sid, clickable);`
 . 確認ダイアログを表示するかどうかを設定する(default:true) +
 `AMoAdCocos2dxModule::setInterstitialDialogShown (sid, shown);`
+. リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue +
+`AMoAdCocos2dxModule::setInterstitialAutoReload (sid, false);`
+. 広告をロードする。 +
+`AMoAdCocos2dxModule::loadInterstitialAd (sid);`
 . ボタン押下時など広告の表示を開始したいタイミングで、showInterstitialAd()メソッドを呼び出します。 +
 `AMoAdCocos2dxModule::showInterstitialAd (sid);`
 
