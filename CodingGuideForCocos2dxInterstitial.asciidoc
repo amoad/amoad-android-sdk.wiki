@@ -110,6 +110,23 @@ sidを指定して広告の表示を行います。
 |sid |string 2+|管理画面から発行されるsidを設定してください
 |===
 
+==== AMoAdCocos2dxModule::setInterstitialAutoReload()
+自動リロードフラグを設定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|autoReload |bool 2+|自動リロードをするかどうか
+|===
+
+==== AMoAdCocos2dxModule::loadInterstitialAd()
+広告をロードする。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|===
+
 ==== AMoAdCocos2dxModule::closeInterstitialAd()
 sidを指定して広告を閉じます。
 [options="header"]
