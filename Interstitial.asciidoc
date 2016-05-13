@@ -43,8 +43,8 @@ NOTE: 広告取得エラーの場合、インタースティシャル広告は�
 |===
 
 NOTE: 広告の表示には、AMoAd SDKが必要です。 +
-SDKの導入については、こちら（link:../Install/Install.asciidoc[iOS版]
-/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
+SDKの導入については、こちら（link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio[Android Studio版]
+ / https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse[Eclipse版]）をご参照ください。
 
 == カスタマイズ
 パネル、リンクボタン、閉じるボタンの画像を自由にカスタマイズすることができます。
