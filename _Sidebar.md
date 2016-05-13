@@ -7,7 +7,7 @@
  - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForInterstitial)
 - Unity
  - [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity)
- - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnity)
+ - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnityInterstitial)
 - Cocos2d-x
  - [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx)
  - [実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dx)
