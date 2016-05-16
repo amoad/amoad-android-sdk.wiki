@@ -1,6 +1,4 @@
-:Version: 1.3.0
-
-= インタースティシャル（全画面）広告ガイド AMoAd Unity Plugin {version} Guide
+= インタースティシャル広告 実装ガイド for Unity Plugin
 
 toc::[]
 
