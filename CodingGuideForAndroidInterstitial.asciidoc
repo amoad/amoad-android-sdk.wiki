@@ -1,6 +1,4 @@
-:Version: 4.5.0
-
-= インタースティシャル（全画面）広告ガイド AMoAd SDK {version} Guide for Android
+= インタースティシャル広告 実装ガイド for Android
 
 toc::[]
 
