@@ -1,6 +1,4 @@
-:Version: 1.3.0
-
-= インタースティシャル（全画面）広告ガイド AMoAd Cocos2dx Module {version} Guide
+= インタースティシャル広告 導入ガイド for Cocos2d-x Module
 
 toc::[]
 
