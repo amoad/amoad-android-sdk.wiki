@@ -1,6 +1,4 @@
-:Version: 4.5.0
-
-= AMoAd SDK {version} Setup Guide for Android - Android Studio 版
+= SDK 導入ガイド for Android(Android Studio 版)
 
 toc::[]
 
