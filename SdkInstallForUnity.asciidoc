@@ -1,6 +1,4 @@
-:Version: 1.3.0
-
-= AMoAd Unity Plugin {version} Guide
+= Unity Plugin 導入ガイド
 
 toc::[]
 
