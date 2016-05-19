@@ -1,9 +1,9 @@
 ## ディスプレイ広告
 ### インストール
-- [SDK導入ガイド(Android Studio)](https://github.com/amoad/amoad-android-sdk/wiki/InstallForAndroidStudio)
-- [SDK導入ガイド(Eclipse)](https://github.com/amoad/amoad-android-sdk/wiki/InstallForEclipse)
-- [Unityプラグイン](https://github.com/amoad/amoad-android-sdk/wiki/InstallForUnity)
-- [Cocos2d-xモジュール](https://github.com/amoad/amoad-android-sdk/wiki/InstallForCocos2dx)
+- [SDK導入ガイド(Android Studio)](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio)
+- [SDK導入ガイド(Eclipse)](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse)
+- [Unityプラグイン](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity)
+- [Cocos2d-xモジュール](https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx)
 
 ### インライン
 - [SDK実装ガイド](https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForAndroidInline)
