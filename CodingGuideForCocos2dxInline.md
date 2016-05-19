@@ -1,0 +1,1 @@
+CodingGuideForCocos2dxInline
