@@ -36,11 +36,23 @@ NOTE: 広告取得エラーの場合、インタースティシャル広告は�
 [options="header"]
 |===
 |プラグイン |対応状況 |マニュアル |サンプルコード
-|なし、(AMoAd SDKのみ) |対応済み |https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Programming-Display.asciidoc[あり] |あり + 
+|なし、(AMoAd SDKのみ) 
+|対応済み 
+|link:CodingGuideForAndroidInterstitial[あり] 
+|あり + 
 (link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AndroidStudio/DisplayInterstitial/AMoAdInterstitialSample[Android Sdutio版] / link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/Eclipse/DisplayInterstitial/AMoAdInterstitialSample[Eclipse版])
-|link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity[Unityプラグイン] |対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnity[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
-|link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx[Cocos2d-xモジュール] |対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dx[あり] |なし（担当営業までお問合せください）
-|AdMobメディエーション アダプタ |対応済み |- |-
+
+|link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity[Unityプラグイン] 
+|対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnityInterstitial[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
+
+|link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx[Cocos2d-xモジュール] 
+|対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dxInterstitial[あり] 
+|link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/Cocos2dxModule/[あり]
+
+|AdMobメディエーション アダプタ 
+|対応済み 
+|- 
+|-
 |===
 
 NOTE: 広告の表示には、AMoAd SDKが必要です。 +
