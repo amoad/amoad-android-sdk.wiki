@@ -29,7 +29,7 @@ Project Navigatorを開き、Modulesフォルダ以下のファイルをすべ�
 1.「Modules/AMoAd.jar」を「project/module/lib/」にコピーする +
 2.「Modules/images/」フォルダ以下の画像ファイルを「project/module/src/main/res/drawable-mdpi/」にコピーする
 [TIP]
-image:Images/AndroidStudioAddSdk.png[width="250px"]
+image:Images/AndroidStudioAddSdk.png[width="300px"]
 
 == マニフェスト設定
 
