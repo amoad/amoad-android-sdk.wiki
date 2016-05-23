@@ -33,9 +33,9 @@
 
 ### ネイティブHTML広告
 [概要](NativeHtml)
-- [Android実装ガイド](CodingGuideForAndroidNativeHtml)
-- [Unity実装ガイド](CodingGuideForUnityNativeHtml)
-- [Cocos2d-x実装ガイド](CodingGuideForCocos2dxNativeHtml)
+- [Android実装ガイド](https://github.com/amoad/amoad-native-android-sdk)
+- [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
+- [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
 
 ### (旧)ネイティブ広告
 [概要](OldNative)
