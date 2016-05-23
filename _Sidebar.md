@@ -45,3 +45,9 @@
 [概要](ListView)
 - [Android実装ガイド](CodingGuideForAndroidListView)
 
+## その他
+### AdMobメディエーション アダプタ
+- [導入ガイド](AdMobInstall)
+- [ダウンロード](https://github.com/amoad/amoad-android-sdk/raw/master/AdMobMediation/AMoAdGmAdapter.jar)
+### WebViewサポート機能
+- [実装ガイド](WebViewSupport)
