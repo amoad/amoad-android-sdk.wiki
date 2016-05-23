@@ -32,7 +32,6 @@
 - [Android実装ガイド](CodingGuideForAndroidPreroll)
 
 ### ネイティブHTML広告
-[概要](NativeHtml)
 - [Android実装ガイド](https://github.com/amoad/amoad-native-android-sdk)
 - [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
