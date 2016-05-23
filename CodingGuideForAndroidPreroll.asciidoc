@@ -1,4 +1,4 @@
-= プリロール広告ガイド AMoAd SDK Guide for Android
+= プリロール広告 実装ガイド for Android
 
 toc::[]
 
