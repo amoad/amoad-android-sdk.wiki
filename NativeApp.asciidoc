@@ -21,7 +21,7 @@ image:Images/NativeApp.png[
 管理画面より広告取得数とキャッシュ数の設定ができます。
 
 .管理画面の設定
-image:Images/NativeAppSettings.png[
+image:Images/NativeSettings.png[
 "管理画面", width=320]
 
 TIP: 広告取得数は画面上の広告数で、キャッシュ数は広告を表示する画面の数に該当します。
