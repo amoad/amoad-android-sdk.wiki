@@ -20,8 +20,8 @@ WebViewにアドタグを貼るとき以下の機能を提供する。
 ## インストール
 インストールガイド
 
-* link:Setup-AndroidStudio.asciidoc[AndroidStudioの場合]
-* link:Setup-Eclipse.asciidoc[Eclipseの場合]
+* link:SdkInstallForAndroidStudio[AndroidStudioの場合]
+* link:SdkInstallForEclipse[Eclipseの場合]
 
 ## 実装
 
@@ -84,5 +84,5 @@ webView.loadDataWithBaseURL("http://example.com", html.toString(), "text/html", 
 ## サンプルコード
 管理画面から取得したアドタグを設定して動かしてください
 
-* link:../Samples/Eclipse/WebView/AMoAdWebViewSample[Eclipse版]
-* link:../Samples/AndroidStudio/WebView/AMoAdWebViewSample[AndroidStudio版]
+* link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AndroidStudio/WebView/AMoAdWebViewSample[AndroidStudio版]
+* link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/Eclipse/WebView/AMoAdWebViewSample[Eclipse版]
