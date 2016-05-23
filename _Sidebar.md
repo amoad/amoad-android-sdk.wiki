@@ -36,12 +36,12 @@
 - [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
 
-### (旧)ネイティブ広告
-#### ネイティブApp
+## (旧)ネイティブ広告
+### ネイティブApp
 [概要](NativeApp)
 - [Android実装ガイド](CodingGuideForAndroidNativeApp)
 
-#### リストビュー
+### リストビュー
 [概要](ListView)
 - [Android実装ガイド](CodingGuideForAndroidListView)
 
