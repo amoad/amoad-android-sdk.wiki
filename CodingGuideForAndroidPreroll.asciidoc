@@ -74,6 +74,11 @@ public class MainActivity extends Activity {
 }
 ----
 
+=== サンプルアプリ
+- link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AndroidStudio/NativePreRoll/AMoAdPreRollSample[Android Studio版]
+- link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/Eclipse/NativePreRoll/AMoAdPreRollSample[Eclipse版]
+
+
 == API詳細
 === NativePreRollクラス
 
