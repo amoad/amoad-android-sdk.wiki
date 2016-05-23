@@ -25,8 +25,7 @@
 - [Cocos2d-xモジュール](SdkInstallForCocos2dx)
 
 ### インフィード広告
-[概要](Infeed)
-- [Android実装ガイド](CodingGuideForAndroidInfeed)
+- [Android実装ガイド](https://github.com/amoad/amoad-nativelist-android-sdk)
 
 ### プリロール広告
 [概要](Preroll)
