@@ -71,8 +71,8 @@ image:Images/Admin4.png[width="800px"]
 * AMoAd SDK の導入方法については、link:Setup.asciidoc[AMoAd SDK導入]を参考にしてください。
 
 === AMoAd AdMob Mediation アダプタを導入する
-. AMoAdGmAdapter_{Version}.jar をlibs フォルダにコピーする。
-. AMoAdGmAdapter_{Version}.jar が自動的にライブラリに追加されます。 +
+. AMoAdGmAdapter.jar をlibs フォルダにコピーする。
+. AMoAdGmAdapter.jar が自動的にライブラリに追加されます。 +
 ※ 自動的に追加されない場合はプロジェクトのプロパティから手動で追加してください。
 . AdView のsetAdUnitId メソッドにて、AdMob 管理画面の広告ユニット一覧に表示されてい
 る「広告ユニットID」を設定してください。]
