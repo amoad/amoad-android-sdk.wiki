@@ -1,4 +1,4 @@
-### ディスプレイ広告
+## ディスプレイ広告
 ### インストール
 - [SDK導入ガイド(Android Studio)](SdkInstallForAndroidStudio)
 - [SDK導入ガイド(Eclipse)](SdkInstallForEclipse)
@@ -17,8 +17,7 @@
 - [Unity実装ガイド](CodingGuideForUnityInterstitial)
 - [Cocos2d-x実装ガイド](CodingGuideForCocos2dxInterstitial)
 
----
-### ネイティブ広告
+## ネイティブ広告
 ### インストール
 - [SDK導入ガイド(Android Studio)](SdkInstallForAndroidStudio)
 - [SDK導入ガイド(Eclipse)](SdkInstallForEclipse)
@@ -37,8 +36,7 @@
 - [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
 
----
-### (旧)ネイティブ広告
+## (旧)ネイティブ広告
 ### ネイティブApp
 [概要](NativeApp)
 - [Android実装ガイド](CodingGuideForAndroidNativeApp)
@@ -47,8 +45,7 @@
 [概要](ListView)
 - [Android実装ガイド](CodingGuideForAndroidListView)
 
----
-### その他
+## その他
 ### AdMobメディエーション アダプタ
 - [導入ガイド](AdMobInstall)
 - [ダウンロード](https://github.com/amoad/amoad-android-sdk/raw/master/AdMobMediation/AMoAdGmAdapter.jar)
