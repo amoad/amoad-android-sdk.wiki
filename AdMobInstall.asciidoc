@@ -68,7 +68,7 @@ image:Images/Admin4.png[width="800px"]
 
 == アプリケーションの設定
 === AMoAd SDK を導入する
-* AMoAd SDK の導入方法については、link:Setup.asciidoc[AMoAd SDK導入]を参考にしてください。
+* AMoAd SDK の導入方法については、AMoAd SDK導入(link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForAndroidStudio[Android Studio版] / link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForEclipse[Eclipse版])を参考にしてください。
 
 === AMoAd AdMob Mediation アダプタを導入する
 . AMoAdGmAdapter.jar をlibs フォルダにコピーする。
