@@ -21,8 +21,8 @@
 ### インストール
 - [SDK導入ガイド(Android Studio)](SdkInstallForAndroidStudio)
 - [SDK導入ガイド(Eclipse)](SdkInstallForEclipse)
-- [Unityプラグイン](SdkInstallForUnity)
-- [Cocos2d-xモジュール](SdkInstallForCocos2dx)
+- [Unityプラグイン](SdkInstallForNativeUnity)
+- [Cocos2d-xモジュール](SdkInstallForNativeCocos2dx)
 
 ### インフィード広告
 - [Android実装ガイド](https://github.com/amoad/amoad-nativelist-android-sdk)
