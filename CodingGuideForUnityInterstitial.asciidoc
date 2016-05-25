@@ -16,8 +16,6 @@ toc::[]
 `AMoAdUnityPlugin.SetInterstitialLandscapePanel (sid, imageName);`
 . 広告面をクリックできるかどうかを設定する：デフォルトはtrue +
 `AMoAdUnityPlugin.SetInterstitialDisplayClickable (sid, clickable);`
-. 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue +
-`AMoAdUnityPlugin.SetInterstitialDialogShown (sid, shown);`
 . リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue +
 `AMoAdUnityPlugin.SetInterstitialAutoReload (sid, false);`
 . 広告をロードする。 +
