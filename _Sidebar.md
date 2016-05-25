@@ -30,8 +30,6 @@
 ### プリロール広告
 [概要](Preroll)
 - [Android実装ガイド](CodingGuideForAndroidPreroll)
-- [サンプルコード(AndroidStudio版)](https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AndroidStudio/NativePreRoll/AMoAdPreRollSample)
-- [サンプルコード(Eclipse版)](https://github.com/amoad/amoad-android-sdk/tree/master/Samples/Eclipse/NativePreRoll/AMoAdPreRollSample)
 
 ### ネイティブHTML広告
 - [Android実装ガイド](https://github.com/amoad/amoad-native-android-sdk)
