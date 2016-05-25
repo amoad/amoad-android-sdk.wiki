@@ -5,7 +5,6 @@ toc::[]
 :numbered:
 :sectnums:
 
-# WebViewサポート機能 実装ガイド
 ## 概要
 WebViewにアドタグを貼るとき以下の機能を提供する。
 
