@@ -5,4 +5,4 @@ toc::[]
 :numbered:
 :sectnums:
 
-[デモアプリを参考にしてください](https://github.com/amoad/amoad-native-unity-sdk)
+link:https://github.com/amoad/amoad-native-unity-sdk[こちら]のデモアプリを参考にしてください
