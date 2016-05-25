@@ -1,4 +1,4 @@
-= インタースティシャル広告 導入ガイド for Cocos2d-x Module
+= インタースティシャル広告 実装ガイド for Cocos2d-x Module
 
 toc::[]
 
