@@ -166,15 +166,6 @@ public class MainActivity extends Activity {
 |resId |int 2+|横画面のパネルに使用する画像のリソースＩＤ
 |===
 
-==== setDisplayClickable関数
-広告面をクリックできるかどうかを設定する。
-[options="header"]
-|===
-|パラメタ名 |Type 2+|Value
-|sid |String 2+|管理画面から発行されるsidを設定してください
-|clickable |boolean 2+|広告面をクリックできるかどうか(default:true)
-|===
-
 ==== setDialogShown関数
 確認ダイアログを表示するかどうかを設定する。
 [options="header"]
