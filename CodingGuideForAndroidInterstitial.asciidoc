@@ -18,10 +18,6 @@ toc::[]
 	com.amoad.InterstitialAd.setPortraitPanel(SID, R.drawable.amoad_panel);
 	com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
 
-. 広告面をクリックできるかどうかを設定する(default:true)
-
-	com.amoad.InterstitialAd.setDisplayClickable(SID, clickable);
-
 . リロードを手動にしたい場合はautoReloadにfalseを設定する(default:true) +
 ※autoReloadをfalseに設定した場合は、毎回load関数を呼ぶ必要があります
 
@@ -79,8 +75,6 @@ public class MainActivity extends Activity {
     // 横画面のパネル画像（380dpx310dp）
     com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
 
-    // 広告面をクリックできるかどうかを設定する：デフォルトはtrue
-    //com.amoad.InterstitialAd.setDisplayClickable(SID, false);
     // 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue
     //com.amoad.InterstitialAd.setDialogShown(SID, false);
     // リロードを手動にしたい場合はautoReloadにfalseを設定する
