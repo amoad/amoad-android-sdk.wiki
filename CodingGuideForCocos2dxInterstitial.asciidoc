@@ -14,8 +14,6 @@ toc::[]
 . 横・縦画面のパネル画像をファイル名で設定します。 +
 `AMoAdCocos2dxModule::setInterstitialPortraitPanel (sid, imageName);` +
 `AMoAdCocos2dxModule::setInterstitialLandscapePanel (sid, imageName);`
-. 広告面をクリックできるかどうかを設定する(default:true) +
-`AMoAdCocos2dxModule::setInterstitialDisplayClickable (sid, clickable);`
 . リロードを手動にしたい場合はautoReloadにfalseを設定する(毎回load関数を呼ぶ必要があります)：デフォルトはtrue +
 `AMoAdCocos2dxModule::setInterstitialAutoReload (sid, false);`
 . 広告をロードする。 +
