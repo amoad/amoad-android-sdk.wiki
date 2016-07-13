@@ -75,11 +75,6 @@ public class MainActivity extends Activity {
     // 横画面のパネル画像（380dpx310dp）
     com.amoad.InterstitialAd.setLandscapePanel(SID, R.drawable.amoad_panel_l);
 
-    // 確認ダイアログを表示するかどうかを設定する：デフォルトはtrue
-    //com.amoad.InterstitialAd.setDialogShown(SID, false);
-    // リロードを手動にしたい場合はautoReloadにfalseを設定する
-    //com.amoad.InterstitialAd.setAutoReload(SID, false);
-
     // 広告をロードする
     com.amoad.InterstitialAd.load(this, SID, new com.amoad.AdLoadListener() {
       @Override
