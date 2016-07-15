@@ -1,15 +1,16 @@
 # AMoAd Android SDK Guide
 
 ### インストール
-- [導入ガイド](Install)
+- [導入ガイド-AndroidStudio](SdkInstallForAndroidStudio)
+- [導入ガイド-Eclipse](SdkInstallForEclipse)
 
 ### インライン広告
 - [概要](Inline)
-- [実装ガイド](CodingGuide)
+- [実装ガイド](CodingGuideForAndroidInline)
 
 ### インタースティシャル広告
 - [概要](Interstitial)
-- [実装ガイド](InterstitialCodingGuide)
+- [実装ガイド](CodingGuideForAndroidInterstitial)
 
 ### ネイティブHTML広告
 - [概要](NativeHtml)
@@ -29,18 +30,18 @@
 
 ### スクリーン(プリロール)広告
 - [概要](PreRoll)
-- [実装ガイド](PreRollCodingGuide)
+- [実装ガイド](CodingGuideForAndroidPreroll)
 
 ### 旧ネイティブ広告
 ネイティブHTML広告、インフィード広告の利用をご検討ください。
 
 **ネイティブApp**<br />
 - [概要](NativeApp)
-- [実装ガイド](NativeAppCodingGuide)
+- [実装ガイド](CodingGuideForAndroidNativeApp)
 
 **リストビュー**<br />
 - [概要](ListView)
-- [実装ガイド](ListViewCodingGuide)
+- [実装ガイド](CodingGuideForAndroidListView)
 
 
 ### その他
@@ -54,6 +55,7 @@
 
 - [実装ガイド](WebViewSupport)
 
+<!--
 ### ログ・トレース機能
-
 - [設定ガイド](Logger)
+-->
