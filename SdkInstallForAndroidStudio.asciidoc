@@ -55,4 +55,4 @@ image:Images/AndroidStudioAddSdk.png[width="300px"]
 </manifest>
 ----
 
-== link:SdkInstallForEclipse[SDK 導入ガイド for Android(Eclipse版)]
+== link:SdkInstallForEclipse[その他Eclipseの導入方法はこちらで]
