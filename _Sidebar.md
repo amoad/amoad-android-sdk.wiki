@@ -1,7 +1,8 @@
 # AMoAd Android SDK Guide
 
 ### インストール
-- [導入ガイド](SdkInstallForAndroidStudio)
+- [導入ガイド-AndroidStudio](SdkInstallForAndroidStudio)
+- [導入ガイド-Eclipse](SdkInstallForEclipse)
 
 ### インライン広告
 - [概要](Inline)
