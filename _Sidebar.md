@@ -14,19 +14,13 @@
 
 ### ネイティブHTML広告
 - [概要](NativeHtml)
-- [実装ガイド](https://github.com/amoad/amoad-native-android-sdk)
-
-<!--
 - [実装ガイド](NativeHtmlCodingGuide)
--->
 
 ### インフィード広告
 <!--
 - [概要](Infeed)
-- [実装ガイド](InfeedCodingGuide)
 -->
-コンテンツに広告画像とテキストを表示できる
-- [実装ガイド](https://github.com/amoad/amoad-nativelist-android-sdk)
+- [実装ガイド](InfeedCodingGuide)
 
 ### スクリーン(プリロール)広告
 - [概要](PreRoll)
@@ -47,7 +41,7 @@
 ### その他
 
 **AdMobメディエーション**<br />
-- [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AdMobInstall)
+- [導入ガイド](AdMobInstall)
 - [ダウンロード](https://github.com/amoad/amoad-android-sdk/raw/master/AdMobMediation/AMoAdGmAdapter.jar)
 
 
