@@ -11,6 +11,11 @@ toc::[]
 
 . 広告情報を取得する
 [source,java]
+JSONObject css = null;//CSS指定可能
+try {
+    css = new JSONObject("{\"border\": \"dotted 2px #0000ff\"}");
+} catch (JSONException e) {
+}
 Native.load(this, sid, "ad1", new ResultListener() {
             @Override
             public void onResult(String sid, String tag, Result result, JSONObject info) {
@@ -26,7 +31,7 @@ Native.load(this, sid, "ad1", new ResultListener() {
                         break;
                 }
             }
-        });
+        }, css);
 
 . 広告ビューを表示する
 [source,java]
