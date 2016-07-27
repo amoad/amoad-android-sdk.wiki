@@ -102,7 +102,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onSaveInstanceState(Bundle outState) {
         super.onSaveInstanceState(outState);
         outState.putParcelable("item", mBannerItem);
-        outState.putParcelableArrayList("items", new ArrayList<Parcelable>(mAdapter.getItems()));
+        outState.putParcelableArrayList("items", new ArrayList<>(mAdapter.getItems()));
     }
 
     @Override
@@ -191,7 +191,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     static class ItemViewAdapter extends RecyclerView.Adapter<ItemViewHolder> {
-        final List<Parcelable> mItems = new ArrayList<Parcelable>();
+        final List<Parcelable> mItems = new ArrayList<>();
         final Context mContext;
 
         ItemViewAdapter(Context context) {
