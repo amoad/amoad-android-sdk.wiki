@@ -11,29 +11,30 @@ toc::[]
 
 . 広告情報を取得する
 [source,java]
-InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
-                @Override
-                public void onLoad(AdList adList, AdResult adResult) {
-                    switch (adResult) {
-                        case Success:
-                            Log.d("TAG", "広告取得成功");
-                            List<AdItem> ads = adList.getAdItemList();//広告リスト
-                            int beginIndex = adList.getBeginIndex();//広告の開始位置
-                            int interval = adList.getInterval();//次の広告との間隔
-                            //TODO 広告を表示する
-                            break;
-                        case Empty:
-                            Log.d("TAG", "空広告");
-                            break;
-                        case Failure:
-                            //TODO 広告取得失敗
-                            Log.d("TAG", "広告取得失敗");
-                    }
+Native.load(this, sid, "ad1", new ResultListener() {
+            @Override
+            public void onResult(String sid, String tag, Result result, JSONObject info) {
+                switch (result) {
+                    case Success:
+                        Toast.makeText(getApplicationContext(), "広告取得成功です。", Toast.LENGTH_SHORT).show();                      
+                        break;
+                    case Empty:
+                        Toast.makeText(getApplicationContext(), "配信広告がありません。", Toast.LENGTH_SHORT).show();
+                        break;
+                    case Failure:
+                        Toast.makeText(getApplicationContext(), "広告取得失敗です。", Toast.LENGTH_SHORT).show();
+                        break;
                 }
-            });
+            }
+        });
+
+. 広告ビューを表示する
+[source,java]
+View adView = Native.getView(sid, "ad1");
+layout.addView(adView);
 
 == API詳細
-=== InfeedAdクラス
+=== Nativeクラス
 ==== setNetworkTimeoutMillis関数
 ネットワーク通信の制限時間を設定する（デフォルトは15秒）。
 [options="header"]
@@ -47,8 +48,10 @@ InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
-|sid |String 2+|管理画面から発行されるsidを設定してください
-|listener|int 2+|ロードリスナー
+|context|Context 2+|アプリコンテキスト
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|listener|ResultListener 2+|広告リクエスト結果を受け取るリスナー
 |===
 
 ==== load関数
@@ -56,7 +59,76 @@ InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
-|sid |String 2+|管理画面から発行されるsidを設定してください
-|listener|int 2+|ロードリスナー
-|option|Map<String, Object> 2+|サーバーに渡す
+|context|Context 2+|アプリコンテキスト
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|listener|ResultListener 2+|広告リクエスト結果を受け取るリスナー
+|option|JSONObject 2+|CSSの文字列
+|===
+
+==== getView関数
+広告Viewを取得する（親ビューにaddしてください）
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|===
+
+==== disposeView関数
+広告Viewを削除する（親ビューからのremoveは行いません）
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|===
+
+==== disposeAllView関数
+すべての広告Viewを削除する（親ビューからのremoveは行いません）
+
+==== reload関数
+広告をリロード（別の広告に更新）する
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|===
+
+==== show関数
+広告Viewを表示する
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|===
+
+==== hide関数
+広告Viewを非表示にする
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|===
+
+==== startRotation関数
+ローテーションを開始する
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
+|seconds|Int 2+|ローテーション間隔（秒）
+|===
+
+==== stopRotation関数
+ローテーションを終了する
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid|String 2+|管理画面から取得した64文字の英数字
+|tag|String 2+|同じsidを複数のビューで使用するときの識別子任意の文字列を指定できます
 |===
