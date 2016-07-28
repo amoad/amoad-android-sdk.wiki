@@ -126,10 +126,6 @@ sidを指定して広告を消します。
 
 TIP: AMoAdUnityPlugin.Show()メソッド呼び出し時、Viewがなければ作成します。同じsidの広告を同じ画面に複数、置くことはできません。
 
-== サンプルアプリケーションの使用方法
-=== AMoAdUnityPluginSample
-
-link:https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/UnityPlugin/AMoAdUnityPluginSample[サンプルコード]
 
 .AMoAdUnityPluginSample.cs
 [source,csharp]

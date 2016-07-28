@@ -40,14 +40,16 @@ NOTE: 広告取得エラーの場合、インタースティシャル広告は�
 |対応済み 
 |link:CodingGuideForAndroidInterstitial[あり] 
 |あり + 
-(link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AndroidStudio/DisplayInterstitial/AMoAdInterstitialSample[Android Sdutio版] / link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/Eclipse/DisplayInterstitial/AMoAdInterstitialSample[Eclipse版])
+(link:https://github.com/amoad/amoad-android-sdk/tree/master/AMoAdAndroidSdkDemo[Android Studio版] 
+/ link:https://github.com/amoad/amoad-android-sdk/tree/master/AMoAdAndroidSdkDemo(Eclipse)[Eclipse版]
 
 |link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForUnity[Unityプラグイン] 
-|対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnityInterstitial[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
+|対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForUnityInterstitial[あり] 
+|link:https://github.com/amoad/amoad-unity-plugin[あり]
 
 |link:https://github.com/amoad/amoad-android-sdk/wiki/SdkInstallForCocos2dx[Cocos2d-xモジュール] 
 |対応済み |link:https://github.com/amoad/amoad-android-sdk/wiki/CodingGuideForCocos2dxInterstitial[あり] 
-|link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/Cocos2dxModule/[あり]
+|link:https://github.com/amoad/amoad-cocos2dx-module[あり]
 
 |AdMobメディエーション アダプタ 
 |対応済み 
