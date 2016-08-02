@@ -25,7 +25,7 @@ toc::[]
 
 . 広告をロードする。 +
 
-	com.amoad.InterstitialAd.load(activity, SID, ...);
+	com.amoad.InterstitialAd.load(context, SID, ...);
 
 . ボタン押下時など広告の表示を開始したいタイミングで、以下のメソッドを呼び出します。 +
 
