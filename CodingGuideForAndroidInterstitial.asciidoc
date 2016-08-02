@@ -29,7 +29,7 @@ toc::[]
 
 . ボタン押下時など広告の表示を開始したいタイミングで、以下のメソッドを呼び出します。 +
 
-	com.amoad.InterstitialAd.show(SID, ...);
+	com.amoad.InterstitialAd.show(activity, SID, ...);
 
 . 画面回転対応のためActivityのonConfigurationChanged()をオーバーライドする。 +
 
@@ -94,7 +94,7 @@ public class MainActivity extends Activity {
     // インタースティシャル広告がロードされていることを確認する
     if(com.amoad.InterstitialAd.isLoaded(SID)) {
       // インタースティシャル広告を表示する
-      com.amoad.InterstitialAd.show(SID, new com.amoad.InterstitialAd.OnCloseListener() {
+      com.amoad.InterstitialAd.show(MainActivity.this, SID, new com.amoad.InterstitialAd.OnCloseListener() {
         @Override
         public void onClose(com.amoad.InterstitialAd.Result result) {
           switch (result) {
@@ -204,7 +204,7 @@ public class MainActivity extends Activity {
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
-|activity |Activity 2+|
+|context|Context 2+|
 |sid |String 2+|管理画面から発行されるsidを設定してください
 |listener |AdLoadListener 2+|広告ロードリスナー
 |===
@@ -214,6 +214,7 @@ public class MainActivity extends Activity {
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
+|activity |Activity 2+|
 |sid |String 2+|管理画面から発行されるsidを設定してください
 |listener |OnCloseListener 2+|広告のクローズリスナー
 |===
