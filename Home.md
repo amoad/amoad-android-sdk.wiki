@@ -1,3 +1,7 @@
+<div>
+<img width="172" height="61" src="http://www.amoad.com/images/logo.png">
+</div>
+
 # AMoAd Android SDK Guide
 
 ### インストール
