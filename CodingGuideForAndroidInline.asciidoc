@@ -48,6 +48,7 @@ AMoAd SDK for Android（以下、本SDKと表記します）は、Androidデベ�
         xmlns:amoad="http://schemas.amoad.com/apk/res/android"
         amoad:click_transition="jump"
         amoad:rotate_transition="rotate"
+        amoad:responsive_style="true"
         amoad:sid="管理画面から発行されるSIDを設定してください" />
     ...
 
@@ -95,6 +96,7 @@ protected void onCreate(Bundle savedInstanceState) {
     amoadView.setSid("管理画面から発行されるSIDを設定してください");
     amoadView.setRotateTransition(AMoAdView.RotateTransition.ALPHA);
     amoadView.setClickTransition(AMoAdView.ClickTransition.JUMP);
+    amoadView.setResponsiveStyle(true)
 
     ViewGroup content == (ViewGroup) findViewById(R.id.banner);
     content.addView(amoadView);
