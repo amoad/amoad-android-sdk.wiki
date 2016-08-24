@@ -42,7 +42,9 @@ itemView.setOnClickListener(new View.OnClickListener() {
 . 広告ビューを監視する
 ** RecyclerViewの場合
 [source,java]
+...
 //RecyclerView.Adapter#onBindViewHolder()
+@Override
 public void onBindViewHolder(ItemViewHolder vh, int position) {
     ...
     InfeedAd.setVisiblityTracking(context, view, adItem);
@@ -50,7 +52,9 @@ public void onBindViewHolder(ItemViewHolder vh, int position) {
 
 ** ListViewの場合
 [source,java]
+...
 //Adapter#getView()
+@Override
 public View getView(int position, View convertView, ViewGroup parent) {
     ...
     InfeedAd.setVisiblityTracking(context, view, adItem);
@@ -61,6 +65,7 @@ public View getView(int position, View convertView, ViewGroup parent) {
 [source,java]
 ...
 //Activity#onDestroy()
+@Override
 public void onDestroy() {
     InfeedAd.clearVisiblityTracking();
     super.onDestroy();
