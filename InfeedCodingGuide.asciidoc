@@ -86,7 +86,7 @@ public void onDestroy() {
 |パラメタ名 |Type 2+|Value
 |sid |String 2+|管理画面から発行されるsidを設定してください
 |listener|int 2+|ロードリスナー
-|option|Map<String, Object> 2+|サーバーに渡す
+|option|Map<String, Object> 2+|サーバーに渡す情報
 |===
 
 ==== setVisiblityTracking関数
