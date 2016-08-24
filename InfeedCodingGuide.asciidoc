@@ -32,6 +32,18 @@ InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
                 }
             });
 
+. 広告ビューを監視する
+[source,java]
+InfeedAd.setVisiblityTracking(mContext, vh.itemView, adItem);
+
+. 広告ビューの監視を解除する
+[source,java]
+protected void onDestroy() {
+    //Activity.onDestroy()
+    InfeedAd.clearVisiblityTracking();
+    super.onDestroy();
+}
+
 == 実装例
 [source,java]
 ----
