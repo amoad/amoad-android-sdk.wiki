@@ -30,6 +30,16 @@ InfeedAd.load(context, SID, new InfeedAdLoadListener() {
                 }
             });
 
+. 広告ビューのクリックを設定する
+[source,java]
+...
+final AdItem adItem = getAdItem(position);
+itemView.setOnClickListener(new View.OnClickListener() {
+    @Override
+    public void onClick(View v) {
+        adItem.onClick(mContext);
+});
+
 . 広告ビューを監視する
 [source,java]
 ...
