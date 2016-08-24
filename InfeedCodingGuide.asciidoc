@@ -459,3 +459,16 @@ public class MainActivity extends AppCompatActivity {
 |listener|int 2+|ロードリスナー
 |option|Map<String, Object> 2+|サーバーに渡す
 |===
+
+==== setVisiblityTracking関数
+広告ビューを監視する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|context|Context 2+|
+|view|View 2+|広告が表示されるビュー
+|adItem|AdItem 2+|広告情報またはnull
+|===
+
+==== clearVisiblityTracking関数
+広告ビューの監視を解除する。
