@@ -11,7 +11,7 @@ toc::[]
 
 . 広告情報を取得する
 [source,java]
-InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
+InfeedAd.load(context, SID, new InfeedAdLoadListener() {
                 @Override
                 public void onLoad(AdList adList, AdResult adResult) {
                     switch (adResult) {
@@ -32,7 +32,7 @@ InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
 
 . 広告ビューを監視する
 [source,java]
-InfeedAd.setVisiblityTracking(mContext, vh.itemView, adItem);
+InfeedAd.setVisiblityTracking(context, view, adItem);
 
 . 広告ビューの監視を解除する
 [source,java]
