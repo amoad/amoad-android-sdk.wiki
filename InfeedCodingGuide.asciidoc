@@ -17,18 +17,16 @@ InfeedAd.load(getApplicationContext(), SID, new InfeedAdLoadListener() {
                     switch (adResult) {
                         case Success:
                             Log.d("TAG", "広告取得成功");
-                            List<AdItem> ads = adList.getAdItemList();//広告リスト
-                            int beginIndex = adList.getBeginIndex();//広告の開始位置
-                            int interval = adList.getInterval();//次の広告との間隔
-                            //TODO 広告を表示する
+                            mAdapter.addItems(mergeAdItems(items, adList));
                             break;
                         case Empty:
                             Log.d("TAG", "空広告");
                             break;
                         case Failure:
-                            //TODO 広告取得失敗
+                        default:
                             Log.d("TAG", "広告取得失敗");
                     }
+                    mTask = null;
                 }
             });
 
