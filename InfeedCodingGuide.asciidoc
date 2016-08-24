@@ -32,12 +32,27 @@ InfeedAd.load(context, SID, new InfeedAdLoadListener() {
 
 . 広告ビューを監視する
 [source,java]
-InfeedAd.setVisiblityTracking(context, view, adItem);
-
+...
+//RecyclerViewの場合
+//RecyclerView.Adapter#onBindViewHolder()
+public void onBindViewHolder(ItemViewHolder vh, int position) {
+    ...
+    InfeedAd.setVisiblityTracking(context, view, adItem);
+}
+...
+//ListViewの場合
+//Adapter#getView()
+public View getView(int position, View convertView, ViewGroup parent) {
+    ...
+    InfeedAd.setVisiblityTracking(context, view, adItem);
+    return view;
+}
+...
 . 広告ビューの監視を解除する
 [source,java]
-protected void onDestroy() {
-    //Activity.onDestroy()
+...
+//Activity#onDestroy()
+public void onDestroy() {
     InfeedAd.clearVisiblityTracking();
     super.onDestroy();
 }
