@@ -32,8 +32,7 @@ InfeedAd.load(context, SID, new InfeedAdLoadListener() {
 
 . 広告ビューのクリックを設定する
 [source,java]
-...
-final AdItem adItem = getAdItem(position);
+final AdItem adItem = ...;
 itemView.setOnClickListener(new View.OnClickListener() {
     @Override
     public void onClick(View v) {
@@ -41,23 +40,23 @@ itemView.setOnClickListener(new View.OnClickListener() {
 });
 
 . 広告ビューを監視する
+** RecyclerViewの場合
 [source,java]
-...
-//RecyclerViewの場合
 //RecyclerView.Adapter#onBindViewHolder()
 public void onBindViewHolder(ItemViewHolder vh, int position) {
     ...
     InfeedAd.setVisiblityTracking(context, view, adItem);
 }
-...
-//ListViewの場合
+
+** ListViewの場合
+[source,java]
 //Adapter#getView()
 public View getView(int position, View convertView, ViewGroup parent) {
     ...
     InfeedAd.setVisiblityTracking(context, view, adItem);
     return view;
 }
-...
+
 . 広告ビューの監視を解除する
 [source,java]
 ...
