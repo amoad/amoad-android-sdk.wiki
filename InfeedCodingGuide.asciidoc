@@ -47,7 +47,7 @@ itemView.setOnClickListener(new View.OnClickListener() {
 @Override
 public void onBindViewHolder(ItemViewHolder vh, int position) {
     ...
-    InfeedAd.setVisiblityTracking(context, view, adItem);
+    InfeedAd.setViewabilityTracking(context, view, adItem);
 }
 
 ** ListViewの場合
@@ -57,7 +57,7 @@ public void onBindViewHolder(ItemViewHolder vh, int position) {
 @Override
 public View getView(int position, View convertView, ViewGroup parent) {
     ...
-    InfeedAd.setVisiblityTracking(context, view, adItem);
+    InfeedAd.setViewabilityTracking(context, view, adItem);
     return view;
 }
 
@@ -67,7 +67,7 @@ public View getView(int position, View convertView, ViewGroup parent) {
 //Activity#onDestroy()
 @Override
 public void onDestroy() {
-    InfeedAd.clearVisiblityTracking();
+    InfeedAd.clearViewablityTracking();
     super.onDestroy();
 }
 
@@ -103,7 +103,7 @@ public void onDestroy() {
 |option|Map<String, Object> 2+|サーバーに渡す情報
 |===
 
-==== setVisiblityTracking関数
+==== setViewabilityTracking関数
 広告ビューを監視する。
 [options="header"]
 |===
@@ -113,5 +113,5 @@ public void onDestroy() {
 |adItem|AdItem 2+|広告情報またはnull
 |===
 
-==== clearVisiblityTracking関数
+==== clearViewablityTracking関数
 広告ビューの監視を解除する。
