@@ -47,7 +47,7 @@ itemView.setOnClickListener(new View.OnClickListener() {
 @Override
 public void onBindViewHolder(ItemViewHolder vh, int position) {
     ...
-    InfeedAd.setViewabilityTracking(context, view, adItem);
+    InfeedAd.setViewabilityTracking((ViewGroup)vh.itemView, adItem);
 }
 
 ** ListViewの場合
@@ -57,18 +57,8 @@ public void onBindViewHolder(ItemViewHolder vh, int position) {
 @Override
 public View getView(int position, View convertView, ViewGroup parent) {
     ...
-    InfeedAd.setViewabilityTracking(context, view, adItem);
+    InfeedAd.setViewabilityTracking((ViewGroup)view, adItem);
     return view;
-}
-
-. 広告ビューの監視を解除する
-[source,java]
-...
-//Activity#onDestroy()
-@Override
-public void onDestroy() {
-    InfeedAd.clearViewablityTracking();
-    super.onDestroy();
 }
 
 == 実装例
@@ -108,10 +98,6 @@ public void onDestroy() {
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
-|context|Context 2+|
-|view|View 2+|広告が表示されるビュー
+|layout|ViewGroup 2+|広告が表示されるビュー
 |adItem|AdItem 2+|広告情報またはnull
 |===
-
-==== clearViewablityTracking関数
-広告ビューの監視を解除する。
