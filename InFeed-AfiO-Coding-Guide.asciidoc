@@ -1,0 +1,220 @@
+:toc: macro
+
+= インフィード AfiO 実装ガイド
+
+:numbered:
+:sectnums:
+
+
+=== レイアウト作成
+.下記表を参考にレイアウトを作成する
+[options="header"]
+|=======================
+| オブジェクト | クラス | タグ名（android:tag）
+| アイコン画像 | ImageView | AMoAdNativeViewIconImage
+| メイン動画 | AMoAdNativeMainVideoView | AMoAdNativeViewMainVideo
+| タイトルショート | TextView | AMoAdNativeViewTitleShort
+| タイトルロング | TextView | AMoAdNativeViewTitleLong
+| サービス名 | TextView | AMoAdNativeViewServiceName
+| リンク | View | AMoAdNativeViewLink
+|=======================
+
+.layout.xml
+[source, xml]
+----
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.amoad.AMoAdNativeMainVideoView
+        android:id="@+id/main_video"
+        android:layout_width="300dp"
+        android:layout_height="170dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:tag="AMoAdNativeViewMainVideo" />
+
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/main_video"
+        android:layout_margin="5dp"
+        android:tag="AMoAdNativeViewIconImage" />
+
+    <TextView
+        android:id="@+id/service_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/main_video"
+        android:layout_marginTop="5dp"
+        android:layout_toRightOf="@+id/icon"
+        android:tag="AMoAdNativeViewServiceName"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/title_short"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/service_name"
+        android:layout_marginTop="2dp"
+        android:layout_toRightOf="@+id/icon"
+        android:tag="AMoAdNativeViewTitleShort"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/title_long"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/title_short"
+        android:layout_marginTop="2dp"
+        android:layout_toRightOf="@+id/icon"
+        android:tag="AMoAdNativeViewTitleLong"
+        android:textSize="10sp" />
+
+    <Button
+        android:id="@+id/link"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@+id/icon"
+        android:layout_marginRight="5dp"
+        android:layout_toRightOf="@+id/icon"
+        android:tag="AMoAdNativeViewLink"
+        android:textSize="12sp" />
+
+</RelativeLayout>
+----
+
+[TIP]
+クリック領域の設定 : +
+「android:tag="AMoAdNativeViewLink"」でクリック領域の設定ができます。 +
+指定しない場合はレイアウト全体がクリック領域になります。 +
+
+
+=== 表示
+
+.MainFragment.java
+[source, java]
+----
+@Override
+public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+  View v = inflater.inflate(R.layout.fragment_main, container, false);
+
+  AMoAdNativeViewManager.getInstance(getContext()).prepareAd(SID, true, true);
+
+  View adView = AMoAdNativeViewManager.getInstance(getContext()).createView(SID, TAG, R.layout.native_afio);
+  ((ViewGroup) v.findViewById(R.id.ad_view)).addView(adView);
+
+  return v;
+}
+----
+
+.SIDとは
+[TIP]
+管理画面で広告枠を作成したときに発行されるIDです。
+SDKの機能を呼び出すために複数の箇所から参照しますので、
+文字列定数などに保持しておくことをお勧めします。
+
+.TAGとは
+[TIP]
+同一SIDで複数の広告を表示するための識別IDです。 +
+SID + TAG1、SID + TAG2で分けて使うことで同じ広告が表示されることを避けます。
+
+=== 更新
+
+該当するSIDのTAGの広告が更新されます。
+
+[source, java]
+----
+AMoAdNativeViewManager.getInstance(context).updateAd(SID, TAG);
+----
+
+=== クリア
+
+該当するSIDのTAGの広告がクリアされます。（テキストと画像が消える）
+
+[source, java]
+----
+AMoAdNativeViewManager.getInstance(context).clearAd(SID, TAG);
+----
+
+該当するSIDの広告がすべてクリアされます。（テキストと画像が消える）
+[source, java]
+----
+AMoAdNativeViewManager.getInstance(context).clearAds(SID);
+----
+
+=== ダブルタップの設定
+[source, java]
+----
+AMoAdNativeViewCoder coder == new AMoAdNativeViewCoder();
+coder.setTouchType(AMoAdNativeViewCoder.TouchType.DoubleTap);
+
+View templateView == findViewById(R.id.templateView);
+AMoAdNativeViewManager.getInstance(this).renderAd(SID, TAG2, templateView, null, coder);
+----
+
+=== 広告リスナーを設定する
+==== 実装例
+該当するSIDのTAGの広告の取得結果などを通知する。
+
+[source, java]
+----
+AMoAdNativeListener nativeListener = new AMoAdNativeListener() {
+  @Override
+  public void onReceived(String sid, String tag, View templateView, AMoAdNativeListener.Result result) {
+    // 広告情報の取得処理が終わったら呼ばれる
+    switch (result) {
+      case Success: //...
+      case Failure: //...
+      case Empty:   //...
+    }
+  }
+
+  @Override
+  public void onIconReceived(String sid, String tag, View templateView, AMoAdNativeListener.Result result) {
+    // アイコン画像の取得処理が終わったら呼ばれる
+  }
+
+  @Override
+  public void onImageReceived(String sid, String tag, View templateView, AMoAdNativeListener.Result result) {
+    // メイン動画の取得処理が終わったら呼ばれる
+  }
+
+  @Override
+  public void onClicked(String sid, String tag, View templateView) {
+    // 広告がクリックされたら呼ばれる
+  }
+};
+
+View view = AMoAdNativeViewManager.getInstance(context).createView(sid, tag, R.layout.template, nativeListener);
+----
+
+==== タイミング
+image:Images/AfioCallbackTiming.png[width="60%"]
+
+==== ステータス
+image:Images/AfioCallbackStatus.png[width="80%"]
+
+=== デバッグ方法
+
+.ログをコンソールに出力する
+[source, java]
+----
+AMoAdLogger.getInstance().setEnabled(true);
+----
+
+.SDKログをキャッチする
+[source, java]
+----
+AMoAdLogger.getInstance().setEnabled(true);
+AMoAdLogger.getInstance().addAMoAdLoggerListener(new AMoAdLoggerListener() {
+ @Override
+    public void onLog(int level, String tag, String msg, Throwable throwable) {
+        // ログをキャッチする
+    }
+});
+----
