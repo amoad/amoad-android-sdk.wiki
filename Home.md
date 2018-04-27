@@ -28,5 +28,6 @@
 
 ## その他
 - AdMob メディエーション [ [導入ガイド](AdMobInstall), [ダウンロード](https://github.com/amoad/amoad-android-sdk/raw/master/AdMobMediation/AMoAdGmAdapter.jar) ]
-- WebViewサポート機能 [ [実装ガイド](WebViewSupport) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
+- [WebView サポート SDK](https://github.com/amoad/amoad-android-webviewsupport-sdk)
+  - ( 旧 WebView サポート機能 [実装ガイド](WebViewSupport) )
