@@ -31,3 +31,4 @@
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
 - [WebView サポート SDK](https://github.com/amoad/amoad-android-webviewsupport-sdk)
   - ( 旧 WebView サポート機能 [実装ガイド](WebViewSupport) )
+- [beta版 プレイアブル広告機能 [実装ガイド](Playable)]
