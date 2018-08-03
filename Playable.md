@@ -2,7 +2,7 @@
 インストールガイド
 
 * 下記リンク先のplayable-betaのcodeをダウンロードして使用してください。
-* [リンク](https://github.com/amoad/amoad-android-sdk/releases)
+* [ダウンロード・リンク](https://github.com/amoad/amoad-android-sdk/releases)
 
 ## 設定
 
