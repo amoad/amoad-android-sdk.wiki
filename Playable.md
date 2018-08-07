@@ -1,8 +1,8 @@
 ## インストール
 インストールガイド
 
-* 下記リンク先のplayable-betaのcodeをダウンロードして使用してください。
-* [ダウンロード・リンク](https://github.com/amoad/amoad-android-sdk/releases)
+* 下記リンク先からSDKをダウンロードして使用してください。
+* [ダウンロード・リンク](https://github.com/amoad/amoad-Android-sdk/archive/playable_v1.0.0.zip)
 
 ## 設定
 
