@@ -20,7 +20,7 @@ dependencies {
 
 手動でインストールする場合は、Project Navigator を開き、 Modules フォルダ以下のファイルをすべてコピーします。
 
-1. `Modules/AMoAd.aar` を `project/module/lib/` にコピーしてください。
+1. `Modules/AMoAd.aar` を `project/module/libs/` にコピーしてください。
 2. build.gradle に以下の記述を追加してください。
 ```
 repositories {
