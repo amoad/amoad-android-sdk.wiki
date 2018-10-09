@@ -2,10 +2,40 @@
 Android 4.0 ( API Level 14 ) 以降
 
 ## AMoAd SDK の追加
-Project Navigator を開き、 Modules フォルダ以下のファイルをすべてコピーします。
+Gradleを利用してインストールする場合は build.gradle に以下の記述を追加してください。
+```
+repositories {
+  ・・・
+  maven {
+    url 'https://github.com/amoad/amoad-android-sdk-maven/raw/master/'
+  }
+}
+```
+```
+dependencies {
+  ・・・
+  implementation 'com.amoad:amoad-sdk:5.2.2'
+}
+```
 
-1. `Modules/AMoAd.jar` を `project/module/lib/` にコピーしてください。
-2. `Modules/images/` フォルダ以下の画像ファイルを `project/module/src/main/res/drawable-mdpi/` にコピーしてください。
+手動でインストールする場合は、Project Navigator を開き、 Modules フォルダ以下のファイルをすべてコピーします。
+
+1. `Modules/AMoAd.aar` を `project/module/lib/` にコピーしてください。
+2. build.gradle に以下の記述を追加してください。
+```
+repositories {
+  ・・・
+  flatDir{
+      dirs 'libs'
+  }
+}
+```
+```
+dependencies {
+  ・・・
+  implementation 'com.amoad:amoad-sdk:5.2.2'
+}
+```
 
 ![](Images/AndroidStudioAddSdk.png)
 
