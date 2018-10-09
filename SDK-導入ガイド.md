@@ -37,7 +37,7 @@ dependencies {
 }
 ```
 
-![](Images/AndroidStudioAddSdk.png)
+<!-- ![](Images/AndroidStudioAddSdk.png) -->
 
 ## 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
