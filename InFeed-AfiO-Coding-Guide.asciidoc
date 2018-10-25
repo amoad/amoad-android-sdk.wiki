@@ -199,6 +199,54 @@ image:Images/AfioCallbackTiming.png[width="60%"]
 ==== ステータス
 image:Images/AfioCallbackStatus.png[width="80%"]
 
+=== 広告動画リスナーを設定する
+
+広告取得後、広告ViewからAMoAdNativeMainVideoViewのインスタンスを取得してください。 +
+取得したインスタンスにリスナを設定すると、イベントの通知を受けることができます。
+
+==== Javaでの実装例
+
+[source, java]
+----
+AMoAdNativeMainVideoView videoView = this.adView.findViewWithTag("AMoAdNativeViewMainVideo");
+videoView.setListener(new AMoAdNativeMainVideoView.Listener() {
+    @Override
+    public void onStart(AMoAdNativeMainVideoView aMoAdNativeMainVideoView) {
+        // 動画の再生を開始した
+    }
+
+    @Override
+    public void onComplete(AMoAdNativeMainVideoView aMoAdNativeMainVideoView) {
+        // 動画を最後まで再生完了した
+    }
+
+    @Override
+    public void onFailed(AMoAdNativeMainVideoView aMoAdNativeMainVideoView) {
+        // 動画の再生に失敗した
+    }
+});
+----
+
+==== Kotlinでの実装例
+
+[source, kotlin]
+----
+val videoView = this.adView.findViewWithTag<AMoAdNativeMainVideoView>("AMoAdNativeViewMainVideo")
+videoView.setListener(object : AMoAdNativeMainVideoView.Listener {
+    override fun onStart(amoadNativeMainVideoView: AMoAdNativeMainVideoView?) {
+        // 動画の再生を開始した
+    }
+
+    override fun onComplete(amoadNativeMainVideoView: AMoAdNativeMainVideoView?) {
+        // 動画を最後まで再生完了した
+    }
+
+    override fun onFailed(amoadNativeMainVideoView: AMoAdNativeMainVideoView?) {
+        // 動画の再生に失敗した
+    }
+})
+----
+
 === デバッグ方法
 
 .ログをコンソールに出力する
