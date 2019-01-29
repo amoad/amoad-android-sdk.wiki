@@ -17,6 +17,7 @@
 | タイトルロング | TextView | AMoAdNativeViewTitleLong
 | サービス名 | TextView | AMoAdNativeViewServiceName
 | リンク | View | AMoAdNativeViewLink
+| インフォメーションマーク | RelativeLayout | AMoAdNativeViewInformationIcon
 |=======================
 
 .layout.xml
@@ -84,6 +85,14 @@
         android:layout_toRightOf="@+id/icon"
         android:tag="AMoAdNativeViewLink"
         android:textSize="12sp" />
+        
+    <RelativeLayout
+            android:layout_toRightOf="@+id/link"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentTop="true"
+            android:tag="AMoAdNativeViewInformationIcon">
 
 </RelativeLayout>
 ----
