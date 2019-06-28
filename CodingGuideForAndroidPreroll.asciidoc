@@ -21,7 +21,7 @@ NativePreRoll.prepareAd(context, SID);
 . 広告を画面に表示する。 +
 [source,java]
 RelativeLayout containerView = (RelativeLayout) findViewById(R.id.relativelayout);
-NativePreRoll.renderAd(context, SID, TAG1, containerView, analytics, new OnReceiveListener() {
+NativePreRoll.renderAd(context, SID, TAG1, containerView, analytics, false, new OnReceiveListener() {
   @Override
 	public void onReceive(String sid, AMoAdResult result) {
 	}
@@ -54,7 +54,7 @@ public class MainActivity extends Activity {
 		analytics.setParameter("key3", value3);
 
 		com.amoad.NativePreRoll.prepareAd(this, SID);
-		com.amoad.NativePreRoll.renderAd(this, SID, TAG1, (RelativeLayout) (findViewById(R.id.relativelayout)), analytics, new com.amoad.OnReceiveListener() {
+		com.amoad.NativePreRoll.renderAd(this, SID, TAG1, (RelativeLayout) (findViewById(R.id.relativelayout)), analytics, false, new com.amoad.OnReceiveListener() {
 			@Override
 			public void onReceive(String sid, com.amoad.AMoAdResult result) {
 				switch (result.result) {
@@ -96,6 +96,7 @@ public class MainActivity extends Activity {
 |tag |String 2+|同じsidを複数のViwで使用する場合,一意に管理する為に使用する
 |containerView |FrameLayoutまたは、RelativeLayout 2+|広告を乗せるビュー
 |analytics |Analytics 2+|広告分析用データ
+|isFullscreenClickable |Boolean 2+|全画面クリックを可能とするかどうか
 |listener |OnReceiveListener 2+|コールバック
 |===
 
