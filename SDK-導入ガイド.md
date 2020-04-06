@@ -14,7 +14,7 @@ repositories {
 ```
 dependencies {
   ・・・
-  implementation 'com.amoad:amoad-sdk:5.2.2'
+  implementation 'com.amoad:amoad-sdk:+'
 }
 ```
 
