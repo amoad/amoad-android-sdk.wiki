@@ -1,5 +1,6 @@
 ## 対応バージョン
 Android 4.0 ( API Level 14 ) 以降
+AndroidX（広告を表示するViewはAndroidXのものをご使用ください）
 
 ## AMoAd SDK の追加
 Gradleを利用してインストールする場合は build.gradle に以下の記述を追加してください。
@@ -14,7 +15,7 @@ repositories {
 ```
 dependencies {
   ・・・
-  implementation 'com.amoad:amoad-sdk:5.2.2'
+  implementation 'com.amoad:amoad-sdk:+'
 }
 ```
 
