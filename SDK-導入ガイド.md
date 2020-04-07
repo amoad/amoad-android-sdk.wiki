@@ -1,5 +1,6 @@
 ## 対応バージョン
 Android 4.0 ( API Level 14 ) 以降
+
 AndroidX（広告を表示するViewはAndroidXのものをご使用ください）
 
 ## AMoAd SDK の追加
