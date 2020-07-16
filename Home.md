@@ -27,8 +27,5 @@
 - リストビュー [ [概要](ListView), [実装ガイド](CodingGuideForAndroidListView) ]
 
 ## その他
-- AdMob メディエーション [ [導入ガイド](AdMobInstall), [ダウンロード](https://github.com/amoad/amoad-android-sdk/raw/master/AdMobMediation/AMoAdGmAdapter.jar) ]
+- AdMob メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-admob-mediation/wiki) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
-- [WebView サポート SDK](https://github.com/amoad/amoad-android-webviewsupport-sdk)
-  - ( 旧 WebView サポート機能 [実装ガイド](WebViewSupport) )
-- [プレイアブル広告機能 [設定ガイド](Playable)]
