@@ -43,9 +43,12 @@ dependencies {
 
 ## 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
+Google AdMob,Google Tag Managerどちらも導入されていない場合,v16.0.0を指定する用にしてください。
+Google AdMobまたはGoogle Tag Managerを導入されている場合play-services-adsの最新バージョンをご指定していただいて問題ございません。
+
 ```gradle
 dependencies {
-    compile 'com.google.android.gms:play-services-ads:+'
+    compile 'com.google.android.gms:play-services-ads:16.0.0'
 }
 ```
 
@@ -53,4 +56,11 @@ dependencies {
 以下の permission を追加します。
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
+
+```
+
+### Android 12 (API 31) 以降を対象とする場合
+以下のIDFAを使用するため permission を追加します。
+```xml
+<uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
 ```
