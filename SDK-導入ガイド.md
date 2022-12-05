@@ -44,9 +44,6 @@ dependencies {
 ## 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
 
-Google AdMobを導入されていない場合,v16.0.0を指定する用にしてください。<br />
-Google AdMobを導入されている場合,play-services-adsの最新バージョンをご指定していただいて問題ございません。
-
 ```gradle
 dependencies {
     implementation 'com.google.android.gms:play-services-ads-identifier:18.0.1'
