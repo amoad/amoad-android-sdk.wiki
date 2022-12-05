@@ -49,7 +49,7 @@ Google AdMobを導入されている場合,play-services-adsの最新バージ�
 
 ```gradle
 dependencies {
-    compile 'com.google.android.gms:play-services-ads:16.0.0'
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.0.1'
 }
 ```
 
