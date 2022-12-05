@@ -43,6 +43,7 @@ dependencies {
 
 ## 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
+
 Google AdMob,Google Tag Managerどちらも導入されていない場合,v16.0.0を指定する用にしてください。
 Google AdMobまたはGoogle Tag Managerを導入されている場合play-services-adsの最新バージョンをご指定していただいて問題ございません。
 
