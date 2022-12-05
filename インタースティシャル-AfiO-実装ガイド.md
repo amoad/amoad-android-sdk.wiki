@@ -5,6 +5,7 @@
 
 ### 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
+
 ※ appcompat:appcompat v1.2.0以上のバージョンを使用する場合,[androidx.localbroadcastmanager](https://developer.android.com/jetpack/androidx/releases/localbroadcastmanager?hl=ja)も追加してください。
 
 ```gradle
