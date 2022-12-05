@@ -5,11 +5,15 @@
 
 ### 関連ライブラリの追加
 build.gradle の dependencies に下記ライブラリを追加します。
+※ appcompat:appcompat v1.2.0以上のバージョンを使用する場合,[androidx.localbroadcastmanager](https://developer.android.com/jetpack/androidx/releases/localbroadcastmanager?hl=ja)も追加してください。
 
 ```gradle
 dependencies {
-    compile 'com.android.support:appcompat-v7:+'
-    compile 'com.android.support.constraint:constraint-layout:+'
+    implementation 'androidx.appcompat:appcompat:1.5.1'
+    implementation 'androidx.recyclerview:recyclerview:1.2.1'
+    // appcompat v1.2.0以上を使用する場合以下のライブラリも追加お願いします。
+    // v1.2.0未満のバージョンを指定している場合以下のライブラリは不要です。
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
 }
 ```
 
