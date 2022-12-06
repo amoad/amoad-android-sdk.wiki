@@ -54,7 +54,7 @@ dependencies {
 以下の permission を追加します。
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
-
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
 
 ### Android 12 (API 31) 以降を対象とする場合
