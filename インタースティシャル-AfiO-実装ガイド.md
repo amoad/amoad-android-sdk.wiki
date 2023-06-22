@@ -20,10 +20,19 @@ dependencies {
 
 ### AndroidManifest.xml の設定
 以下の Activity を追加します。
-
 ```xml
 <activity android:name="com.amoad.AMoAdInterstitialVideoActivity"/>
 ```
+
+※　AMoAdInterstitialVideoActivityはAppCompatActivityを継承しているので、themeの設定をしていない or AppCompat以外のthemeを指定している場合,themeにAppCompatを指定してください。
+
+```xml
+<activity
+  android:theme="@style/Theme.AppCompat" ←を追加
+  android:name="com.amoad.AMoAdInterstitialVideoActivity"
+/>
+```
+
 
 ## 広告を表示する
 初めに、 AMoAdInterstitialVideo クラスのインスタンスを取得します。
