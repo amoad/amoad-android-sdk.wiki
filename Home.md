@@ -27,5 +27,5 @@
 - リストビュー [ [概要](ListView), [実装ガイド](CodingGuideForAndroidListView) ]
 
 ## その他
-- AdMob メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-admob-mediation/wiki) ]
+- MAX メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AMoAdMaxAdapter) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
