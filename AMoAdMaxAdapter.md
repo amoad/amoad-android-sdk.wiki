@@ -35,17 +35,16 @@ MAXの実装手順に従い、MRECまたはRewarded広告を導入済みであ�
 
 AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)をご確認ください。
 
-## 2. MAXメディエーション用アダプタを導入する(TODO:とりあえず手動インストールを記述)
+## 2. MAXメディエーション用アダプタを導入する
 
-[こちら](https://github.com/amoad/amoad-android-sdk/tree/master/Modules)より`AMoAdMaxAdapter.aar`をダウンロードして、`libs/`フォルダにコピーしてください。。
 
 1. アプリレベルのbuild.gradleファイルを開き、repositoriesに以下を追加してください。
 
     ```
     repositories {
       ・・・
-      flatDir{
-        dirs 'libs'
+      maven {
+        url 'https://github.com/amoad/amoad-android-sdk-maven/raw/master/'
       }
     }
     ```
@@ -55,7 +54,8 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
     ```
     dependencies {
       ・・・
-      implementation (name:'AMoAdMaxAdapter', ext:'aar')
+      implementation 'com.amoad:amoad-sdk:+'
+      implementation 'com.amoad:amoad-max-adapter:+'
     }
     ```
 
