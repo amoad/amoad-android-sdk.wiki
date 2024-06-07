@@ -65,14 +65,15 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 1. 最下部の`Click here to add a Custom Network`をクリックします
 
 1. `Network Type`は`SDK`を選択、Custom Network Nameはユニークな名前を入力(AMoAd等)、`Android/Fire OS Adapter Class Name`は`com.amoad.amoadmaxadapter.AMoAdMediationAdapter`を入力、そしてSaveボタンをクリックし設定を完了します
+  
   <img width="715" alt="MAXMediation-CreateCustomNetwork" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/2514290c-1feb-4067-bf15-1d49ae1114fe">
+
 1. 続いて左メニューのMAX Mediationより`Ad Units`を選択します
 1. 新規にAd Unitを作成する場合は`Create Ad Unit`ボタンを、既存のAd Unitを編集する場合はAd Unit名をクリックします
 1. `Name`はユニークな名前を入力(amoad-mrec-android等)、`Platform`は`Android`を選択後下部にアプリのpackage nameを入力、`Ad Type`は`MREC`または`Rewarded`を選択、Default Waterfallの`Custom Networks`にて上記で作成したCustom Networkをクリックします
 1. `Status`をONにし、`Placement ID`は`sid`を入力、`Custom Parameters`は以下を参考にJSON文字列を入力、`CPM Price`及び`Country Targeting`はアプリに合わせて設定します
   
   <img width="1031" alt="MAXMediation-CustomNetworkSetting" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/57c66b6f-0e8d-4678-9ad6-8fc2fbdeb467">
-
 
     MREC Custom Parametersオプション
     - "rotate_transition": 広告ローテーション時のトランジション
@@ -98,6 +99,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 - 導入検証する際、記載のsidをお使いください。
 
 **Mrec**
+
 - sid: `62056d310111552c109a15499bdc14ecc115433b58ba1c470dd8d65d7e203aaf`
 <img width="378" alt="スクリーンショット 2024-06-07 18 12 56" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/17eba3a9-9b62-4c24-8a87-7e6371e3c8bd">
 
