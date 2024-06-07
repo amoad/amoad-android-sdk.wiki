@@ -65,8 +65,8 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 1. 最下部の`Click here to add a Custom Network`をクリックします
 
 1. `Network Type`は`SDK`を選択、Custom Network Nameはユニークな名前を入力(AMoAd等)、`Android/Fire OS Adapter Class Name`は`com.amoad.amoadmaxadapter.AMoAdMediationAdapter`を入力、そしてSaveボタンをクリックし設定を完了します
-  
-  <img width="715" alt="MAXMediation-CreateCustomNetwork" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/2514290c-1feb-4067-bf15-1d49ae1114fe">
+
+    <img width="715" alt="MAXMediation-CreateCustomNetwork" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/2514290c-1feb-4067-bf15-1d49ae1114fe">
 
 1. 続いて左メニューのMAX Mediationより`Ad Units`を選択します
 1. 新規にAd Unitを作成する場合は`Create Ad Unit`ボタンを、既存のAd Unitを編集する場合はAd Unit名をクリックします
