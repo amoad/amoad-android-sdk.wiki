@@ -99,10 +99,12 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 
 **Mrec**
 - sid: `62056d310111552c109a15499bdc14ecc115433b58ba1c470dd8d65d7e203aaf`
+<img width="378" alt="スクリーンショット 2024-06-07 18 12 56" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/17eba3a9-9b62-4c24-8a87-7e6371e3c8bd">
 
-![スクリーンショット 2024-06-07 14 12 29](https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/385f55fc-2847-489e-b4ce-7036f0301b81)
 
 **Rewarded**
 - sid: `62056d310111552c109a15499bdc14ec9dafa90eb12eb01a1813514d3d22262a` 
 
-https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/255e544c-8432-45dd-9cb5-093a62613a68
+
+https://github.com/amoad/amoad-android-sdk/assets/104749603/042ce05f-e689-4990-a9eb-808ff93b6b6b
+
