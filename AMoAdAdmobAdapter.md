@@ -121,3 +121,25 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
         - "false": 不許可
 
 1. 完了ボタンをクリックして設定を完了後保存ボタンをクリックしてメディエーション グループの編集を完了します
+
+# サンプル
+
+- 導入検証する際、記載のsidをお使いください。
+
+**バナー320x50**
+- sid: `62056d310111552c109a15499bdc14ec0d224a872d91f30de10b16a0290effe1`
+![amoadsample320x50](https://github.com/amoad/amoad-ios-admob-adapter/assets/104749603/29662eee-c720-4f20-a333-b62d713abcc9)
+
+
+**バナー300x250**
+
+- sid: `62056d310111552c109a15499bdc14ecc115433b58ba1c470dd8d65d7e203aaf`
+![amoadsample300x250](https://github.com/amoad/amoad-ios-admob-adapter/assets/104749603/c729ef76-bad3-4721-aa77-9c832a6ca34f)
+
+
+**Rewarded**
+
+- sid: `62056d310111552c109a15499bdc14ec9dafa90eb12eb01a1813514d3d22262a` 
+
+https://github.com/amoad/amoad-ios-admob-adapter/assets/104749603/8c254889-487e-4604-a856-adfda03936e7
+
