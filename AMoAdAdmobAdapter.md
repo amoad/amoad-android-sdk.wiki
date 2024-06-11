@@ -1,4 +1,4 @@
-# AMoAd AdMob メディエーション Android SDK バナー／リワード／リワードインタースティシャル 広告 導入仕様書 1.0.0
+# AMoAd AdMob メディエーション Android SDK バナー／リワード／リワードインタースティシャル 広告 導入仕様書
 
 ## はじめに
 
@@ -87,11 +87,17 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 
 1. 「メディエーション」を選択し、メディエーショングループを作成します
 1. ウォーターフォールから「カスタム イベントを追加」を選択します
-   ![img](./images/AdMobMediation-waterfall.png)
+    
+    <img width="1196" alt="AdMobMediation-waterfall" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/13b9d37f-2196-4d80-8fe9-1f8e55684feb">
+
 1. カスタムイベントのラベル(任意のラベル名を指定下さい)とeCPMを入力します
-   ![img](./images/AdMobMediation-custom-event.png)
+    
+    <img width="561" alt="AdMobMediation-custom-event" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/de98cab8-eae2-489c-84e5-a48369356093">
+
 1. マッピング名(省略可)とClass NameとParameterを入力します(値は以下を参考)
-   ![img](./images/AdMobMediation-adunit-mapping.png)
+   
+    <img width="766" alt="AdMobMediation-adunit-mapping" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/37349337-00f6-467a-af18-441088d81107">
+
 
     Class Name: `com.amoad.amoadadmobadapter.AMoAdAdapter`
 
