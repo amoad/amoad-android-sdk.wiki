@@ -28,4 +28,5 @@
 
 ## その他
 - MAX メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AMoAdMaxAdapter) ]
+- admob メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AMoAdAdmobAdapter) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
