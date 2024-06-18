@@ -15,12 +15,12 @@ MAXの実装手順に従い、MRECまたはRewarded広告を導入済みであ�
 
 - Android Studio Giraffe 以上
 - Android 4.1 以上
-- AMoAd SDK 5.2.23 以上
+- AMoAd SDK 5.2.26 以上
 - AppLovin MAX SDK 11.11.0 以上
 
 ### 確認SDKバージョン
 
-- AMoAd SDK 5.2.23
+- AMoAd SDK 5.2.26
 - AppLovin MAX SDK 12.1.0
 
 ### 導入の流れ
