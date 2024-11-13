@@ -17,6 +17,8 @@ repositories {
 dependencies {
   ・・・
   implementation 'com.amoad:amoad-sdk:+'
+  implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+  implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
 }
 ```
 
