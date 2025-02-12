@@ -65,6 +65,14 @@ dependencies {
 <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
 ```
 
+### ProGuardをご使用されている場合
+
+- ProGuardをご使用される際は、ProGuardルールファイルに下記設定を追加して下さい
+
+```
+-keep public class com.amoad.** { public *; }
+```
+
 ## Google Play データ セーフティ セクションについて
 Google Play データ セーフティ セクションの回答のご参考にしてください。
 
