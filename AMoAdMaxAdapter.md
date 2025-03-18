@@ -1,15 +1,15 @@
-# AMoAd AppLovin MAX メディエーション Android SDK MREC・Rewarded広告 導入仕様書
+# AMoAd AppLovin MAX メディエーション Android SDK MREC・Rewarded・Interstitial広告 導入仕様書
 
 ## はじめに
 
 「AppLovin MAX(以下MAX) メディエーション」の機能を使用してAMoAdの広告を表示することができます。</br>
-MAXの実装手順に従い、MRECまたはRewarded広告を導入済みである必要があります。</br>
+MAXの実装手順に従い、MREC、RewardedまたはInterstitial広告を導入済みである必要があります。</br>
 開発環境にAndroid Studioを使用することを前提とします。<br>
 ※AMoAdより発行された広告の種類とMAXのAdTypeが異ならないように設定して下さい。
 | AMoAd | MAX |
 | :--- | :--- |
 | インライン広告 300x250 | MREC |
-| インタースティシャル AfiO  | Rewarded |
+| インタースティシャル AfiO  | Rewarded or Interstitial |
 
 ### 対応バージョン
 
@@ -72,7 +72,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 
 1. 続いて左メニューのMAX Mediationより`Ad Units`を選択します
 1. 新規にAd Unitを作成する場合は`Create Ad Unit`ボタンを、既存のAd Unitを編集する場合はAd Unit名をクリックします
-1. `Name`はユニークな名前を入力(amoad-mrec-android等)、`Platform`は`Android`を選択後下部にアプリのpackage nameを入力、`Ad Type`は`MREC`または`Rewarded`を選択、Default Waterfallの`Custom Networks`にて上記で作成したCustom Networkをクリックします
+1. `Name`はユニークな名前を入力(amoad-mrec-android等)、`Platform`は`Android`を選択後下部にアプリのpackage nameを入力、`Ad Type`は`MREC`、`Rewarded`または`Interstitial`を選択、Default Waterfallの`Custom Networks`にて上記で作成したCustom Networkをクリックします
 1. `Status`をONにし、`Placement ID`は`sid`を入力、`Custom Parameters`は以下を参考にJSON文字列を入力、`CPM Price`及び`Country Targeting`はアプリに合わせて設定します
   
   <img width="1031" alt="MAXMediation-CustomNetworkSetting" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/57c66b6f-0e8d-4678-9ad6-8fc2fbdeb467">
@@ -88,7 +88,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
         - "none": なし（デフォルト）
         - "jump": ジャンプ
 
-    Rewarded Custom Parametersオプション
+    Rewarded,Interstitial Custom Parametersオプション
     - "tag": 同一SIDで複数の広告を表示するための任意の識別IDの文字列
     - "is_cancellable": 広告キャンセルの許可設定
         - "true": 許可 (**※デフォルト値**)
@@ -106,7 +106,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 <img width="378" alt="スクリーンショット 2024-06-07 18 12 56" src="https://github.com/amoad/amoad-android-sdk/assets/104749603/17eba3a9-9b62-4c24-8a87-7e6371e3c8bd">
 
 
-**Rewarded**
+**Rewarded,Interstitial**
 - sid: `62056d310111552c109a15499bdc14ec9dafa90eb12eb01a1813514d3d22262a` 
 
 
