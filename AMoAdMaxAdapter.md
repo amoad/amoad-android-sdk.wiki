@@ -93,6 +93,9 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
     - "is_cancellable": 広告キャンセルの許可設定
         - "true": 許可 (**※デフォルト値**)
         - "false": 不許可
+    - **reward_type**: リワード付与タイミング(v1.1.3以上)
+        - **completed**  動画再生完了後 (**※デフォルト値**)
+        - **completed_and_close** 動画再生完了している かつ 広告を閉じられたタイミング 
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリに合わせて設定しSaveボタンをクリックし設定を完了します
 
