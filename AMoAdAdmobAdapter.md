@@ -56,6 +56,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
     dependencies {
       ・・・
       implementation 'com.amoad:amoad-sdk:+'
+      implementation 'com.amoad:amoad-admob-adapter:+'
     }
     ```
 
