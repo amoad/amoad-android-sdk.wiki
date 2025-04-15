@@ -117,7 +117,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
     リワード／リワードインタースティシャル Parameterオプション
     - "sid": `sid`を入力
     - "tag": 同一SIDで複数の広告を表示するための任意の識別IDの文字列
-    - "isCancellable": 広告キャンセルの許可設定
+    - "is_cancellable": 広告キャンセルの許可設定
         - "true": 許可
         - "false": 不許可
 
