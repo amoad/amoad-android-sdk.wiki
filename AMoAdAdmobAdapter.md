@@ -102,7 +102,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 
     Class Name: `com.amoad.amoadadmobadapter.AMoAdAdapter`
 
-    バナー Parameterオプション
+    バナー Parameterオプションを含めてJSON形式で指定してください
     - "sid": `sid`を入力
     - "rotate_transition": 広告ローテーション時のトランジション
         - "none": なし（デフォルト）
@@ -114,7 +114,7 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
         - "none": なし（デフォルト）
         - "jump": ジャンプ
 
-    リワード／リワードインタースティシャル Parameterオプション
+    リワード／リワードインタースティシャル Parameterオプションを含めてJSON形式で指定してください
     - "sid": `sid`を入力
     - "tag": 同一SIDで複数の広告を表示するための任意の識別IDの文字列
     - "is_cancellable": 広告キャンセルの許可設定
