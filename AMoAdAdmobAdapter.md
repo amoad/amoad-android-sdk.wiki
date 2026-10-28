@@ -14,14 +14,17 @@ AdMobの実装手順に従い、バナー、リワードまたはリワードイ
 ### 対応バージョン
 
 - Android Studio Giraffe 以上
-- Android 4.1 以上
+- Android 4.4 以上（GMA Next-Gen SDK を使用する場合は Android 7.0 以上）
 - AMoAd SDK 5.2.26 以上
-- AdMob SDK 20.6.0 以上
+- 次のいずれか（AMoAdAdMobAdapter 2.0.0 以上）
+    - Google Mobile Ads SDK 22.0.0 以上
+    - GMA Next-Gen SDK 1.5.0 以上
 
 ### 確認SDKバージョン
 
-- AMoAd SDK 5.2.26
-- AdMob SDK 20.6.0
+- AMoAd SDK 5.2.32
+- Google Mobile Ads SDK 22.0.0
+- GMA Next-Gen SDK 1.5.0
 
 ### 導入の流れ
 
@@ -83,6 +86,18 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
       implementation (name:'AMoAdAdMobAdapter', ext:'aar')
     }
     ```
+
+### GMA Next-Gen SDK を使用する場合
+
+AMoAdAdMobAdapter 2.0.0 以上は GMA Next-Gen SDK に対応しています。アダプタの導入手順は上記と同じです。</br>
+GMA Next-Gen SDK の[メディエーションの設定手順](https://developers.google.com/admob/android/next-gen/mediation)に従い、アプリレベルの build.gradle ファイルで Google Mobile Ads SDK を依存関係から除外してください。
+
+```
+configurations.configureEach {
+  exclude group: "com.google.android.gms", module: "play-services-ads"
+  exclude group: "com.google.android.gms", module: "play-services-ads-lite"
+}
+```
 
 ## 3. AdMobの配信設定を行う
 
