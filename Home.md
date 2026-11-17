@@ -24,6 +24,8 @@
 - リストビュー [ [概要](ListView), [実装ガイド](CodingGuideForAndroidListView) ]
 
 ## その他
+
+-  [Google Play データセーフティガイド](https://github.com/amoad/amoad-android-sdk/wiki/Google-Play-%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%BC%E3%83%95%E3%83%86%E3%82%A3%E5%AF%BE%E5%BF%9C%E3%82%AC%E3%82%A4%E3%83%89) ]
 - MAX メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AMoAdMaxAdapter) ]
 - admob メディエーション [ [導入ガイド](https://github.com/amoad/amoad-android-sdk/wiki/AMoAdAdmobAdapter) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
